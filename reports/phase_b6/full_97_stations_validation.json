@@ -1,0 +1,19 @@
+{
+  "total_combinations_tested": 487,
+  "passed": 487,
+  "failed": 0,
+  "delta_stats": {
+    "nonzero": 394,
+    "zero": 93
+  },
+  "models_used": {
+    "Phase B6 HuberRegressor": 87,
+    "Phase B6 LGBMRegressor_L1": 228,
+    "Persistence Baseline": 65,
+    "Phase B6 CatBoostRegressor_L1": 57,
+    "Persistence Baseline (Spatial Holdout)": 26,
+    "Phase B6 HuberRegressor (Spatial Holdout)": 8,
+    "Phase B6 LGBMRegressor_L1 (Spatial Holdout)": 16
+  },
+  "failures": []
+}

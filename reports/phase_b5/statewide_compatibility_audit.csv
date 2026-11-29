@@ -1,0 +1,5 @@
+category,network,scope,station_count,dev_station_count,held_station_count,total_observations,pre2026_total_obs,pre2026_6h_training_obs,post2026_eval_obs,measurement_unit,physical_reference,sampling_frequency,compatibility_status
+Telemetry (Hyderabad Urban Core),telemetry,hyderabad_core,105,86,9,250264,157555,135285,92709,sensor_level_m,sensor_datum_m,6-hourly (standardised),Primary Target Domain
+Telemetry (Telangana Statewide),telemetry,telangana_statewide,824,683,71,3430606,2794595,1453595,636011,sensor_level_m,sensor_datum_m,6-hourly (standardised),Fully Compatible for Delta & Direction Learning
+Manual (Hyderabad Urban Core),manual,hyderabad_core,92,86,2,7327,6925,6925,402,depth_mbgl,meters_below_ground_level,Monthly,Primary Manual Domain
+Manual (Telangana Statewide),manual,telangana_statewide,1678,1375,144,180399,172397,172397,8002,depth_mbgl,meters_below_ground_level,Monthly,Compatible for Manual Monthly Regional Pretraining

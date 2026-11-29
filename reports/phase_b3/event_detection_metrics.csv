@@ -1,0 +1,17 @@
+network,lead,lead_label,split,pr_auc,event_precision,event_recall,event_f1,tuned_decision_threshold,total_events,detected_events,missed_events
+telemetry,6,6h,test,86.94,73.22,88.9,80.3,0.3,29079,25850,3229
+telemetry,6,6h,spatial_test,85.34,77.33,93.49,84.64,0.3,2258,2111,147
+telemetry,24,24h,test,80.81,64.72,85.27,73.59,0.3,23520,20055,3465
+telemetry,24,24h,spatial_test,81.36,68.94,92.53,79.01,0.3,1835,1698,137
+telemetry,168,7d,test,73.85,58.9,89.6,71.07,0.3,990,887,103
+telemetry,168,7d,spatial_test,79.47,70.71,94.59,80.92,0.3,74,70,4
+telemetry,360,15d,test,68.48,58.87,81.87,68.49,0.3,932,763,169
+telemetry,360,15d,spatial_test,76.19,75.0,96.15,84.27,0.3,78,75,3
+telemetry,720,30d,test,66.01,56.78,92.69,70.42,0.3,971,900,71
+telemetry,720,30d,spatial_test,74.28,75.24,96.34,84.49,0.3,82,79,3
+telemetry,1440,60d,test,67.74,61.66,88.33,72.62,0.3,994,878,116
+telemetry,1440,60d,spatial_test,72.86,79.79,93.75,86.21,0.3,80,75,5
+telemetry,2160,90d,test,60.5,56.24,76.02,64.65,0.3,830,631,199
+telemetry,2160,90d,spatial_test,69.53,70.31,68.18,69.23,0.3,66,45,21
+manual,1,1m,test,87.57,83.17,96.55,89.36,0.3,87,84,3
+manual,1,1m,spatial_test,100.0,25.0,100.0,40.0,0.3,1,1,0

@@ -1,0 +1,6 @@
+ablation_stage,feature_count,temporal_accuracy,temporal_balanced_acc,temporal_macro_f1,temporal_event_recall,spatial_accuracy,spatial_balanced_acc,spatial_macro_f1,spatial_event_recall
+Group_1_B3_Baseline,55,69.75,58.8,57.83,58.75,54.23,53.89,45.2,66.38
+Group_2_Plus_DataQuality,60,69.62,58.49,57.51,58.47,54.75,53.89,46.34,65.07
+Group_3_Plus_TemporalDiurnal,64,70.46,60.39,60.03,61.36,55.29,54.58,47.57,66.87
+Group_4_Plus_StationInvariant,58,69.16,58.28,56.61,59.9,50.22,52.58,40.65,75.97
+Group_5_All_Phase_B4,72,70.14,59.7,59.0,60.39,52.65,54.51,45.08,76.13

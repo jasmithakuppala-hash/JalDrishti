@@ -1,0 +1,5445 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "total_stations": 97,
+    "telemetry_count": 65,
+    "manual_count": 32
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4586,
+          17.3652
+        ]
+      },
+      "properties": {
+        "station_key": "manual-86d7bb0cc1950f02",
+        "station_id": "20220733",
+        "name": "Langer House ",
+        "network": "manual",
+        "latitude": 17.3652,
+        "longitude": 78.4586,
+        "district": "HYDERABAD",
+        "mandal": "Golkonda",
+        "station_role": "spatial_validation",
+        "spatial_group": "manual-0a2f60c018a4e408",
+        "ward_ids_2018": "relation/7856369",
+        "zone_ids_2018": "relation/7867623",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 5.14,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 22,
+          "mean_level": 3.129,
+          "trend_slope_m_per_year": 2.18
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4382,
+          17.384
+        ]
+      },
+      "properties": {
+        "station_key": "manual-f19cce7c97030235",
+        "station_id": "20220734",
+        "name": "Tarnaka ",
+        "network": "manual",
+        "latitude": 17.384,
+        "longitude": 78.4382,
+        "district": "HYDERABAD",
+        "mandal": "Maredpally",
+        "station_role": "spatial_test",
+        "spatial_group": "manual-f19cce7c97030235",
+        "ward_ids_2018": "relation/7857548",
+        "zone_ids_2018": "relation/7868416",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 6.7,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 21,
+          "mean_level": 6.427,
+          "trend_slope_m_per_year": 1.969
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4941,
+          17.3374
+        ]
+      },
+      "properties": {
+        "station_key": "manual-e1a884f2608747b9",
+        "station_id": "20220737",
+        "name": "Golconda",
+        "network": "manual",
+        "latitude": 17.3374,
+        "longitude": 78.4941,
+        "district": "HYDERABAD",
+        "mandal": "Golkonda",
+        "station_role": "development",
+        "spatial_group": "manual-e1a884f2608747b9",
+        "ward_ids_2018": "relation/7856356",
+        "zone_ids_2018": "relation/7867623",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 0.0,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 2,
+          "mean_level": 3.4,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.451,
+          17.3395
+        ]
+      },
+      "properties": {
+        "station_key": "manual-a7b9bc8d87bc19e8",
+        "station_id": "20220738",
+        "name": "Kavadiguda",
+        "network": "manual",
+        "latitude": 17.3395,
+        "longitude": 78.451,
+        "district": "HYDERABAD",
+        "mandal": "Musheerabad",
+        "station_role": "development",
+        "spatial_group": "manual-a7b9bc8d87bc19e8",
+        "ward_ids_2018": "relation/7856365",
+        "zone_ids_2018": "relation/7867623",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 3.74,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 22,
+          "mean_level": 3.26,
+          "trend_slope_m_per_year": 0.625
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5773,
+          17.4001
+        ]
+      },
+      "properties": {
+        "station_key": "manual-311fc9e78d8c7314",
+        "station_id": "20220195",
+        "name": "Bachupally",
+        "network": "manual",
+        "latitude": 17.4001,
+        "longitude": 78.5773,
+        "district": "MEDCHAL",
+        "mandal": "Bachpalle",
+        "station_role": "development",
+        "spatial_group": "manual-005ba2c274addc1a",
+        "ward_ids_2018": "relation/7850118",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 77.42,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 17,
+          "mean_level": 73.453,
+          "trend_slope_m_per_year": 1.377
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5533,
+          17.4316
+        ]
+      },
+      "properties": {
+        "station_key": "manual-e199d61869ee4e62",
+        "station_id": "20220740",
+        "name": "Velugu Gutta-14",
+        "network": "manual",
+        "latitude": 17.4316,
+        "longitude": 78.5533,
+        "district": "MEDCHAL",
+        "mandal": "Uppal",
+        "station_role": "development",
+        "spatial_group": "manual-e199d61869ee4e62",
+        "ward_ids_2018": "relation/7849315",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 0.0,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 1,
+          "mean_level": 0.0,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.54689,
+          17.40629
+        ]
+      },
+      "properties": {
+        "station_key": "manual-feffb6e4b1df537b",
+        "station_id": "20220741",
+        "name": "Nacharam",
+        "network": "manual",
+        "latitude": 17.40629,
+        "longitude": 78.54689,
+        "district": "MEDCHAL",
+        "mandal": "Uppal",
+        "station_role": "development",
+        "spatial_group": "manual-e199d61869ee4e62",
+        "ward_ids_2018": "relation/7852446",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 2.82,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 21,
+          "mean_level": 2.808,
+          "trend_slope_m_per_year": 1.085
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5226,
+          17.3817
+        ]
+      },
+      "properties": {
+        "station_key": "manual-fa3b35b2ef2f7f05",
+        "station_id": "20220743",
+        "name": "Fathulaguda",
+        "network": "manual",
+        "latitude": 17.3817,
+        "longitude": 78.5226,
+        "district": "MEDCHAL",
+        "mandal": "Uppal",
+        "station_role": "development",
+        "spatial_group": "manual-1c3b4015dcbdea86",
+        "ward_ids_2018": "relation/7866626",
+        "zone_ids_2018": "relation/7868416",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 26.69,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 21,
+          "mean_level": 18.646,
+          "trend_slope_m_per_year": 8.456
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4762,
+          17.5085
+        ]
+      },
+      "properties": {
+        "station_key": "manual-13ee9823776b3e0e",
+        "station_id": "20220762",
+        "name": "Jeedimetla",
+        "network": "manual",
+        "latitude": 17.5085,
+        "longitude": 78.4762,
+        "district": "MEDCHAL",
+        "mandal": "Quthbullapur",
+        "station_role": "development",
+        "spatial_group": "manual-005ba2c274addc1a",
+        "ward_ids_2018": "relation/7852866",
+        "zone_ids_2018": "relation/7868233",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 20.29,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 18,
+          "mean_level": 15.762,
+          "trend_slope_m_per_year": 1.064
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4121,
+          17.4839
+        ]
+      },
+      "properties": {
+        "station_key": "manual-57a916c1ff455595",
+        "station_id": "20220764",
+        "name": "Kukatpally",
+        "network": "manual",
+        "latitude": 17.4839,
+        "longitude": 78.4121,
+        "district": "MEDCHAL",
+        "mandal": "Kukatpally",
+        "station_role": "development",
+        "spatial_group": "manual-57a916c1ff455595",
+        "ward_ids_2018": "relation/7858404",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 13.11,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 20,
+          "mean_level": 23.425,
+          "trend_slope_m_per_year": -19.893
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.536383,
+          17.48415
+        ]
+      },
+      "properties": {
+        "station_key": "manual-44a2b6801c7af0a2",
+        "station_id": "20220765",
+        "name": "Malkajgiri",
+        "network": "manual",
+        "latitude": 17.48415,
+        "longitude": 78.536383,
+        "district": "MEDCHAL",
+        "mandal": "Malkajgiri",
+        "station_role": "development",
+        "spatial_group": "manual-197e83dfd1bc0382",
+        "ward_ids_2018": "relation/7849498",
+        "zone_ids_2018": "relation/7868233",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 18.13,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 21,
+          "mean_level": 12.835,
+          "trend_slope_m_per_year": 3.416
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5724,
+          17.4849
+        ]
+      },
+      "properties": {
+        "station_key": "manual-81005a787be0725f",
+        "station_id": "20220766",
+        "name": "Kushaiguda",
+        "network": "manual",
+        "latitude": 17.4849,
+        "longitude": 78.5724,
+        "district": "MEDCHAL",
+        "mandal": "Kapra",
+        "station_role": "development",
+        "spatial_group": "manual-81005a787be0725f",
+        "ward_ids_2018": "relation/7849545",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 4.67,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 21,
+          "mean_level": 3.958,
+          "trend_slope_m_per_year": -0.444
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.544,
+          17.4979
+        ]
+      },
+      "properties": {
+        "station_key": "manual-111491146d3b0025",
+        "station_id": "20220767",
+        "name": "China kandiguda",
+        "network": "manual",
+        "latitude": 17.4979,
+        "longitude": 78.544,
+        "district": "MEDCHAL",
+        "mandal": "Alwal",
+        "station_role": "development",
+        "spatial_group": "manual-111491146d3b0025",
+        "ward_ids_2018": "relation/7849498",
+        "zone_ids_2018": "relation/7868233",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 0.0,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 1,
+          "mean_level": 0.0,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5119,
+          17.4973
+        ]
+      },
+      "properties": {
+        "station_key": "manual-fabf48b40b5cce5a",
+        "station_id": "20220768",
+        "name": "Alwal",
+        "network": "manual",
+        "latitude": 17.4973,
+        "longitude": 78.5119,
+        "district": "MEDCHAL",
+        "mandal": "Alwal",
+        "station_role": "development",
+        "spatial_group": "manual-fabf48b40b5cce5a",
+        "ward_ids_2018": "relation/7858296",
+        "zone_ids_2018": "relation/7868233",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 5.44,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 21,
+          "mean_level": 3.944,
+          "trend_slope_m_per_year": 3.117
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5639905,
+          17.3292275
+        ]
+      },
+      "properties": {
+        "station_key": "manual-9fcbcbd6abad266c",
+        "station_id": "20220746",
+        "name": "Hafeezpet",
+        "network": "manual",
+        "latitude": 17.3292275,
+        "longitude": 78.5639905,
+        "district": "RANGAREDDY",
+        "mandal": "Serilingampally",
+        "station_role": "development",
+        "spatial_group": "manual-74b240e469f81cf6",
+        "ward_ids_2018": "relation/7850230",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 28.0,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 22,
+          "mean_level": 19.3,
+          "trend_slope_m_per_year": 19.146
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5368858,
+          17.3312558
+        ]
+      },
+      "properties": {
+        "station_key": "manual-b59f1291614774d9",
+        "station_id": "20220747",
+        "name": "Serilingampally",
+        "network": "manual",
+        "latitude": 17.3312558,
+        "longitude": 78.5368858,
+        "district": "RANGAREDDY",
+        "mandal": "Serilingampally",
+        "station_role": "development",
+        "spatial_group": "manual-74b240e469f81cf6",
+        "ward_ids_2018": "relation/7850229",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 20.6,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 22,
+          "mean_level": 17.943,
+          "trend_slope_m_per_year": 7.029
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6012876,
+          17.3250846
+        ]
+      },
+      "properties": {
+        "station_key": "manual-59a23f909407a1a8",
+        "station_id": "20220748",
+        "name": "Kondapur",
+        "network": "manual",
+        "latitude": 17.3250846,
+        "longitude": 78.6012876,
+        "district": "RANGAREDDY",
+        "mandal": "Serilingampally",
+        "station_role": "development",
+        "spatial_group": "manual-079242bbe74c33d0",
+        "ward_ids_2018": "None",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-04-01T00:00:00",
+          "value": 98.93,
+          "age_days": -31.0,
+          "freshness_status": "fresh",
+          "record_count": 18,
+          "mean_level": 41.997,
+          "trend_slope_m_per_year": 46.06
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5819811,
+          17.3158101
+        ]
+      },
+      "properties": {
+        "station_key": "manual-903665c482bcbab7",
+        "station_id": "20220749",
+        "name": "Gachibowli",
+        "network": "manual",
+        "latitude": 17.3158101,
+        "longitude": 78.5819811,
+        "district": "RANGAREDDY",
+        "mandal": "Serilingampally",
+        "station_role": "development",
+        "spatial_group": "manual-903665c482bcbab7",
+        "ward_ids_2018": "relation/7850230",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 8.93,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 22,
+          "mean_level": 6.578,
+          "trend_slope_m_per_year": 2.453
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5789951,
+          17.3386625
+        ]
+      },
+      "properties": {
+        "station_key": "manual-a4ab6cfb30df3de2",
+        "station_id": "20220750",
+        "name": "Miyapur",
+        "network": "manual",
+        "latitude": 17.3386625,
+        "longitude": 78.5789951,
+        "district": "RANGAREDDY",
+        "mandal": "Serilingampally",
+        "station_role": "development",
+        "spatial_group": "manual-74b240e469f81cf6",
+        "ward_ids_2018": "relation/7850180",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 2.35,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 22,
+          "mean_level": 1.661,
+          "trend_slope_m_per_year": 1.433
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4458362,
+          17.3150624
+        ]
+      },
+      "properties": {
+        "station_key": "manual-60553477ade9cd85",
+        "station_id": "20220751",
+        "name": "Mailardevpally",
+        "network": "manual",
+        "latitude": 17.3150624,
+        "longitude": 78.4458362,
+        "district": "RANGAREDDY",
+        "mandal": "Rajendranagar",
+        "station_role": "development",
+        "spatial_group": "manual-005ba2c274addc1a",
+        "ward_ids_2018": "relation/7849357",
+        "zone_ids_2018": "relation/7867623",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 13.01,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 22,
+          "mean_level": 7.627,
+          "trend_slope_m_per_year": 9.446
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4458362,
+          17.3150624
+        ]
+      },
+      "properties": {
+        "station_key": "manual-ea269046e1b894d6",
+        "station_id": "20220753",
+        "name": "Gaganpahad",
+        "network": "manual",
+        "latitude": 17.3150624,
+        "longitude": 78.4458362,
+        "district": "RANGAREDDY",
+        "mandal": "Rajendranagar",
+        "station_role": "development",
+        "spatial_group": "manual-005ba2c274addc1a",
+        "ward_ids_2018": "relation/7849357",
+        "zone_ids_2018": "relation/7867623",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 11.89,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 22,
+          "mean_level": 8.462,
+          "trend_slope_m_per_year": 5.131
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5493094,
+          17.3474449
+        ]
+      },
+      "properties": {
+        "station_key": "manual-f68abff87e7df721",
+        "station_id": "20220754",
+        "name": "Mansoorabad",
+        "network": "manual",
+        "latitude": 17.3474449,
+        "longitude": 78.5493094,
+        "district": "RANGAREDDY",
+        "mandal": "Saroornagar",
+        "station_role": "development",
+        "spatial_group": "manual-07094388269e5690",
+        "ward_ids_2018": "relation/7861520",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 0.0,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 18,
+          "mean_level": 8.673,
+          "trend_slope_m_per_year": -6.323
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5361284,
+          17.3394194
+        ]
+      },
+      "properties": {
+        "station_key": "manual-dcb269da81d85241",
+        "station_id": "20220755",
+        "name": "Bahadurguda",
+        "network": "manual",
+        "latitude": 17.3394194,
+        "longitude": 78.5361284,
+        "district": "RANGAREDDY",
+        "mandal": "Saroornagar",
+        "station_role": "development",
+        "spatial_group": "manual-dcb269da81d85241",
+        "ward_ids_2018": "relation/7861522",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-04-01T00:00:00",
+          "value": 34.11,
+          "age_days": -31.0,
+          "freshness_status": "fresh",
+          "record_count": 20,
+          "mean_level": 27.474,
+          "trend_slope_m_per_year": -38.099
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.566028,
+          17.3554533
+        ]
+      },
+      "properties": {
+        "station_key": "manual-07094388269e5690",
+        "station_id": "20220756",
+        "name": "Kharmanghat",
+        "network": "manual",
+        "latitude": 17.3554533,
+        "longitude": 78.566028,
+        "district": "RANGAREDDY",
+        "mandal": "Saroornagar",
+        "station_role": "development",
+        "spatial_group": "manual-07094388269e5690",
+        "ward_ids_2018": "relation/7850180",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 15.76,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 22,
+          "mean_level": 13.881,
+          "trend_slope_m_per_year": 3.772
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.3341835,
+          17.4623093
+        ]
+      },
+      "properties": {
+        "station_key": "manual-eae9ecbf0b4ab4c1",
+        "station_id": "20220757",
+        "name": "Sahednagar Colony",
+        "network": "manual",
+        "latitude": 17.4623093,
+        "longitude": 78.3341835,
+        "district": "RANGAREDDY",
+        "mandal": "Hayathnagar",
+        "station_role": "development",
+        "spatial_group": "manual-903665c482bcbab7",
+        "ward_ids_2018": "relation/7848824",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 5.71,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 22,
+          "mean_level": 5.021,
+          "trend_slope_m_per_year": 1.019
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.3493524,
+          17.5042971
+        ]
+      },
+      "properties": {
+        "station_key": "manual-74b240e469f81cf6",
+        "station_id": "20220758",
+        "name": "Vanasthalipuram",
+        "network": "manual",
+        "latitude": 17.5042971,
+        "longitude": 78.3493524,
+        "district": "RANGAREDDY",
+        "mandal": "Hayathnagar",
+        "station_role": "development",
+        "spatial_group": "manual-74b240e469f81cf6",
+        "ward_ids_2018": "relation/7853540",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 0.0,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 16,
+          "mean_level": 15.915,
+          "trend_slope_m_per_year": -10.005
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.3529093,
+          17.4635924
+        ]
+      },
+      "properties": {
+        "station_key": "manual-c4da4125945e6291",
+        "station_id": "20220759",
+        "name": "Hayathnagar",
+        "network": "manual",
+        "latitude": 17.4635924,
+        "longitude": 78.3529093,
+        "district": "RANGAREDDY",
+        "mandal": "Hayathnagar",
+        "station_role": "development",
+        "spatial_group": "manual-079242bbe74c33d0",
+        "ward_ids_2018": "relation/7853545",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 13.31,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 22,
+          "mean_level": 11.386,
+          "trend_slope_m_per_year": -0.491
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.3211188,
+          17.4797696
+        ]
+      },
+      "properties": {
+        "station_key": "manual-a3ca58182a96353b",
+        "station_id": "20220760",
+        "name": "Autonagar",
+        "network": "manual",
+        "latitude": 17.4797696,
+        "longitude": 78.3211188,
+        "district": "RANGAREDDY",
+        "mandal": "Hayathnagar",
+        "station_role": "development",
+        "spatial_group": "manual-74b240e469f81cf6",
+        "ward_ids_2018": "relation/7853544",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 10.32,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 20,
+          "mean_level": 10.997,
+          "trend_slope_m_per_year": -12.747
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.3565156,
+          17.4868302
+        ]
+      },
+      "properties": {
+        "station_key": "manual-ce2b220a42fdbb6e",
+        "station_id": "20220761",
+        "name": "Bhupesh Guptha Nagar, Jillalguda",
+        "network": "manual",
+        "latitude": 17.4868302,
+        "longitude": 78.3565156,
+        "district": "RANGAREDDY",
+        "mandal": "Balapur",
+        "station_role": "development",
+        "spatial_group": "manual-74b240e469f81cf6",
+        "ward_ids_2018": "relation/7853542",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 12.59,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 22,
+          "mean_level": 9.217,
+          "trend_slope_m_per_year": 1.994
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.532944,
+          17.352667
+        ]
+      },
+      "properties": {
+        "station_key": "manual-e6d4e2d96b991d0c",
+        "station_id": "20220769",
+        "name": "Saroornagar",
+        "network": "manual",
+        "latitude": 17.352667,
+        "longitude": 78.532944,
+        "district": "RANGAREDDY",
+        "mandal": "Saroornagar",
+        "station_role": "development",
+        "spatial_group": "manual-e6d4e2d96b991d0c",
+        "ward_ids_2018": "relation/7861520",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 12.52,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 22,
+          "mean_level": 7.994,
+          "trend_slope_m_per_year": 3.602
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.388511,
+          17.419833
+        ]
+      },
+      "properties": {
+        "station_key": "manual-fd8871eb438db0c1",
+        "station_id": "20220771",
+        "name": "Raidurg",
+        "network": "manual",
+        "latitude": 17.419833,
+        "longitude": 78.388511,
+        "district": "RANGAREDDY",
+        "mandal": "Serilingampally",
+        "station_role": "development",
+        "spatial_group": "manual-fd8871eb438db0c1",
+        "ward_ids_2018": "relation/7853545",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 16.66,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 22,
+          "mean_level": 9.66,
+          "trend_slope_m_per_year": 3.32
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.35375,
+          17.441861
+        ]
+      },
+      "properties": {
+        "station_key": "manual-ac7437e95913fe1d",
+        "station_id": "20220772",
+        "name": "Gachibowli",
+        "network": "manual",
+        "latitude": 17.441861,
+        "longitude": 78.35375,
+        "district": "RANGAREDDY",
+        "mandal": "Serilingampally",
+        "station_role": "development",
+        "spatial_group": "manual-903665c482bcbab7",
+        "ward_ids_2018": "relation/7848824",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "below ground level",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "insufficient_spatial_validation"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-05-01T00:00:00",
+          "value": 11.7,
+          "age_days": -61.0,
+          "freshness_status": "fresh",
+          "record_count": 22,
+          "mean_level": 8.447,
+          "trend_slope_m_per_year": 1.948
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            1
+          ],
+          "horizon_unit": "months",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {}
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.484,
+          17.333
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-51c22428bbb7a931",
+        "station_id": "Chandraingutta",
+        "name": "Chandraingutta",
+        "network": "telemetry",
+        "latitude": 17.333,
+        "longitude": 78.484,
+        "district": "HYDERABAD",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-005ba2c274addc1a",
+        "ward_ids_2018": "relation/7856359",
+        "zone_ids_2018": "relation/7867623",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -18.864,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 3034,
+          "mean_level": -14.062,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.450174,
+          17.428044
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-c3c96fd5a0c6ad1d",
+        "station_id": "Cme Premises, Chinthalbasti",
+        "name": "Cme Premises, Chinthalbasti",
+        "network": "telemetry",
+        "latitude": 17.428044,
+        "longitude": 78.450174,
+        "district": "HYDERABAD",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-079242bbe74c33d0",
+        "ward_ids_2018": "relation/7852804",
+        "zone_ids_2018": "relation/7868416",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-08-27T00:00:00",
+          "value": -11.915,
+          "age_days": -179.0,
+          "freshness_status": "fresh",
+          "record_count": 854,
+          "mean_level": -5.867,
+          "trend_slope_m_per_year": -3.166
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.485,
+          17.381
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-840fd6dfc19a100b",
+        "station_id": "Darul Shifa",
+        "name": "Darul Shifa",
+        "network": "telemetry",
+        "latitude": 17.381,
+        "longitude": 78.485,
+        "district": "HYDERABAD",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-2af28290058cf4f1",
+        "ward_ids_2018": "relation/7854080",
+        "zone_ids_2018": "relation/7868416",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -9.195,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2740,
+          "mean_level": -4.97,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.484698,
+          17.409199
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-5c29eb33cfb65a53",
+        "station_id": "Fever Hospital, Nallakunta",
+        "name": "Fever Hospital, Nallakunta",
+        "network": "telemetry",
+        "latitude": 17.409199,
+        "longitude": 78.484698,
+        "district": "HYDERABAD",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-83f83e4ceda34a47",
+        "ward_ids_2018": "relation/7858226",
+        "zone_ids_2018": "relation/7868416",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -3.97,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 3267,
+          "mean_level": -4.129,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.449566,
+          17.382154
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-52b3ebc1a76f48e5",
+        "station_id": "Govt. Polytechnic,  Masab Tank.",
+        "name": "Govt. Polytechnic,  Masab Tank.",
+        "network": "telemetry",
+        "latitude": 17.382154,
+        "longitude": 78.449566,
+        "district": "HYDERABAD",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-005ba2c274addc1a",
+        "ward_ids_2018": "relation/7857548",
+        "zone_ids_2018": "relation/7868416",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -8.886,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2818,
+          "mean_level": -6.239,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.505605,
+          17.42697
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-8db4ad81134ccd10",
+        "station_id": "Govt.Jr.College,West Maredpally",
+        "name": "Govt.Jr.College,West Maredpally",
+        "network": "telemetry",
+        "latitude": 17.42697,
+        "longitude": 78.505605,
+        "district": "HYDERABAD",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-005ba2c274addc1a",
+        "ward_ids_2018": "relation/7854091",
+        "zone_ids_2018": "relation/7868233",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -6.902,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2866,
+          "mean_level": -6.858,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.44525,
+          17.397638
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-5bda493f208f7962",
+        "station_id": "Himayanagar",
+        "name": "Himayanagar",
+        "network": "telemetry",
+        "latitude": 17.397638,
+        "longitude": 78.44525,
+        "district": "HYDERABAD",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-005ba2c274addc1a",
+        "ward_ids_2018": "relation/7857547",
+        "zone_ids_2018": "relation/7868416",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -3.319,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2750,
+          "mean_level": -1.772,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.496983,
+          17.398141
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-7548d3298c31a298",
+        "station_id": "Indira Park",
+        "name": "Indira Park",
+        "network": "telemetry",
+        "latitude": 17.398141,
+        "longitude": 78.496983,
+        "district": "HYDERABAD",
+        "mandal": "Unspecified Mandal",
+        "station_role": "spatial_validation",
+        "spatial_group": "manual-945f84a1de565227",
+        "ward_ids_2018": "relation/7854085",
+        "zone_ids_2018": "relation/7868416",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -2.096,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2495,
+          "mean_level": -2.184,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.508,
+          17.361
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-794690c9913a1d06",
+        "station_id": "Juvinile Home",
+        "name": "Juvinile Home",
+        "network": "telemetry",
+        "latitude": 17.361,
+        "longitude": 78.508,
+        "district": "HYDERABAD",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-a342c0d70dc2d8e6",
+        "ward_ids_2018": "relation/7861524",
+        "zone_ids_2018": "relation/7867623",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -6.816,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 3017,
+          "mean_level": -10.566,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.437,
+          17.374
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-c5b61d8af1d77800",
+        "station_id": "Kulsanapur",
+        "name": "Kulsanapur",
+        "network": "telemetry",
+        "latitude": 17.374,
+        "longitude": 78.437,
+        "district": "HYDERABAD",
+        "mandal": "Unspecified Mandal",
+        "station_role": "spatial_validation",
+        "spatial_group": "manual-54c2db35f57f345a",
+        "ward_ids_2018": "relation/7865924",
+        "zone_ids_2018": "relation/7868416",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -11.623,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2109,
+          "mean_level": -7.349,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.512,
+          17.422
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-60ded574d3fccb4b",
+        "station_id": "Musheerabad_1",
+        "name": "Musheerabad_1",
+        "network": "telemetry",
+        "latitude": 17.422,
+        "longitude": 78.512,
+        "district": "HYDERABAD",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-005ba2c274addc1a",
+        "ward_ids_2018": "relation/7854090",
+        "zone_ids_2018": "relation/7868233",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-10-26T00:00:00",
+          "value": -7.766,
+          "age_days": -239.0,
+          "freshness_status": "fresh",
+          "record_count": 2214,
+          "mean_level": -7.035,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.474,
+          17.385
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-60fbce8843d1923a",
+        "station_id": "Nampally_1",
+        "name": "Nampally_1",
+        "network": "telemetry",
+        "latitude": 17.385,
+        "longitude": 78.474,
+        "district": "HYDERABAD",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-005ba2c274addc1a",
+        "ward_ids_2018": "relation/7865919",
+        "zone_ids_2018": "relation/7868416",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-23T00:00:00",
+          "value": -3.085,
+          "age_days": -267.0,
+          "freshness_status": "fresh",
+          "record_count": 2491,
+          "mean_level": -3.59,
+          "trend_slope_m_per_year": -7.225
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.443916,
+          17.442333
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-1fd318e595fadf7e",
+        "station_id": "S.R.Nagar",
+        "name": "S.R.Nagar",
+        "network": "telemetry",
+        "latitude": 17.442333,
+        "longitude": 78.443916,
+        "district": "HYDERABAD",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-005ba2c274addc1a",
+        "ward_ids_2018": "relation/7857794",
+        "zone_ids_2018": "relation/7868416",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -15.613,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 3345,
+          "mean_level": -14.349,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.483009,
+          17.435418
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-667e2cedad84bd4d",
+        "station_id": "Sanjeevaiah Park, Hussian Sagar.",
+        "name": "Sanjeevaiah Park, Hussian Sagar.",
+        "network": "telemetry",
+        "latitude": 17.435418,
+        "longitude": 78.483009,
+        "district": "HYDERABAD",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-30c39501385c95bf",
+        "ward_ids_2018": "relation/7857840",
+        "zone_ids_2018": "relation/7868233",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-09-23T18:00:00",
+          "value": -2.28,
+          "age_days": -206.8,
+          "freshness_status": "fresh",
+          "record_count": 827,
+          "mean_level": -5.558,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.432194,
+          17.372444
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-2f5b59cda15c26b3",
+        "station_id": "Shalivahana Nagar",
+        "name": "Shalivahana Nagar",
+        "network": "telemetry",
+        "latitude": 17.372444,
+        "longitude": 78.432194,
+        "district": "HYDERABAD",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-3222728b57a91417",
+        "ward_ids_2018": "relation/7867249",
+        "zone_ids_2018": "relation/7867623",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-09-25T00:00:00",
+          "value": -1.799,
+          "age_days": -208.0,
+          "freshness_status": "fresh",
+          "record_count": 2361,
+          "mean_level": -3.021,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.433853,
+          17.452381
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-26da2f3c045a6730",
+        "station_id": "Stdc Chest Hospital,  Erragadda",
+        "name": "Stdc Chest Hospital,  Erragadda",
+        "network": "telemetry",
+        "latitude": 17.452381,
+        "longitude": 78.433853,
+        "district": "HYDERABAD",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-2e3a2075cc1cb94b",
+        "ward_ids_2018": "relation/7857798",
+        "zone_ids_2018": "relation/7868416",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-16T00:00:00",
+          "value": -6.819,
+          "age_days": -260.0,
+          "freshness_status": "fresh",
+          "record_count": 2159,
+          "mean_level": -4.364,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.415346,
+          17.412964
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-65aedcf19c29a2c2",
+        "station_id": "Vengal Rao Park, Srinagar Colony",
+        "name": "Vengal Rao Park, Srinagar Colony",
+        "network": "telemetry",
+        "latitude": 17.412964,
+        "longitude": 78.415346,
+        "district": "HYDERABAD",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-005ba2c274addc1a",
+        "ward_ids_2018": "relation/7848859",
+        "zone_ids_2018": "relation/7868416",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -8.638,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 1688,
+          "mean_level": -7.182,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.512569,
+          17.496861
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-e1b666a0d89fffa0",
+        "station_id": "Alwal_2",
+        "name": "Alwal_2",
+        "network": "telemetry",
+        "latitude": 17.496861,
+        "longitude": 78.512569,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-fabf48b40b5cce5a",
+        "ward_ids_2018": "relation/7858296",
+        "zone_ids_2018": "relation/7868233",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -5.194,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 3315,
+          "mean_level": -4.314,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5418,
+          17.5265
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-4e14a34aa23171bb",
+        "station_id": "Barsapet",
+        "name": "Barsapet",
+        "network": "telemetry",
+        "latitude": 17.5265,
+        "longitude": 78.5418,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "telemetry-4e14a34aa23171bb",
+        "ward_ids_2018": "relation/7849439",
+        "zone_ids_2018": "relation/7868233",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -9.254,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 3407,
+          "mean_level": -7.35,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.578297,
+          17.490547
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-7df5fcd99a00d0bd",
+        "station_id": "Bjr Colony",
+        "name": "Bjr Colony",
+        "network": "telemetry",
+        "latitude": 17.490547,
+        "longitude": 78.578297,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "telemetry-7df5fcd99a00d0bd",
+        "ward_ids_2018": "relation/7849545",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -4.692,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2808,
+          "mean_level": -11.369,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5442,
+          17.4979
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-562672cfb0852220",
+        "station_id": "China Kandiguda",
+        "name": "China Kandiguda",
+        "network": "telemetry",
+        "latitude": 17.4979,
+        "longitude": 78.5442,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-111491146d3b0025",
+        "ward_ids_2018": "relation/7849498",
+        "zone_ids_2018": "relation/7868233",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -9.9,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2846,
+          "mean_level": -7.747,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5744,
+          17.3718
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-7c8a6a44fb5b7496",
+        "station_id": "Fathulaguda",
+        "name": "Fathulaguda",
+        "network": "telemetry",
+        "latitude": 17.3718,
+        "longitude": 78.5744,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-1c3b4015dcbdea86",
+        "ward_ids_2018": "None",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -24.633,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 3242,
+          "mean_level": -19.996,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4871,
+          17.4745
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-86ef5bb3c2a09669",
+        "station_id": "Hasmathpet_1",
+        "name": "Hasmathpet_1",
+        "network": "telemetry",
+        "latitude": 17.4745,
+        "longitude": 78.4871,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "telemetry-86ef5bb3c2a09669",
+        "ward_ids_2018": "relation/7858294",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -1.463,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2943,
+          "mean_level": -1.462,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.476111,
+          17.508569
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-80547dd09e6f7124",
+        "station_id": "Jeedimetla/Peta Basheerabad",
+        "name": "Jeedimetla/Peta Basheerabad",
+        "network": "telemetry",
+        "latitude": 17.508569,
+        "longitude": 78.476111,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-005ba2c274addc1a",
+        "ward_ids_2018": "relation/7852866",
+        "zone_ids_2018": "relation/7868233",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -25.957,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2291,
+          "mean_level": -18.231,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.563964,
+          17.4876
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-5a8c06ce2b7be2ab",
+        "station_id": "Kapra_1",
+        "name": "Kapra_1",
+        "network": "telemetry",
+        "latitude": 17.4876,
+        "longitude": 78.563964,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "telemetry-5a8c06ce2b7be2ab",
+        "ward_ids_2018": "relation/7849497",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -14.941,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2769,
+          "mean_level": -12.444,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.548664,
+          17.37288
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-40d44f3b07cc7114",
+        "station_id": "Kothapet_2",
+        "name": "Kothapet_2",
+        "network": "telemetry",
+        "latitude": 17.37288,
+        "longitude": 78.548664,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-7c45a073af693972",
+        "ward_ids_2018": "relation/7852364",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-24T00:00:00",
+          "value": -18.717,
+          "age_days": -268.0,
+          "freshness_status": "fresh",
+          "record_count": 3470,
+          "mean_level": -14.617,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.412778,
+          17.499722
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-9c38937fac141878",
+        "station_id": "Kphb",
+        "name": "Kphb",
+        "network": "telemetry",
+        "latitude": 17.499722,
+        "longitude": 78.412778,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-3222728b57a91417",
+        "ward_ids_2018": "relation/7852864",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -47.836,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2303,
+          "mean_level": -46.957,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4122,
+          17.4839
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-1e223ee41341592e",
+        "station_id": "Kukatpalli",
+        "name": "Kukatpalli",
+        "network": "telemetry",
+        "latitude": 17.4839,
+        "longitude": 78.4122,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-57a916c1ff455595",
+        "ward_ids_2018": "relation/7858404",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-22T00:00:00",
+          "value": -40.855,
+          "age_days": -266.0,
+          "freshness_status": "fresh",
+          "record_count": 1935,
+          "mean_level": -36.698,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5365,
+          17.4837
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-519abad9aa0ae236",
+        "station_id": "Malkajgiri",
+        "name": "Malkajgiri",
+        "network": "telemetry",
+        "latitude": 17.4837,
+        "longitude": 78.5365,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-197e83dfd1bc0382",
+        "ward_ids_2018": "relation/7849498",
+        "zone_ids_2018": "relation/7868233",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -19.017,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2867,
+          "mean_level": -14.048,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.55938,
+          17.454747
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-59dc6a0f89f275dd",
+        "station_id": "Moula-Ali",
+        "name": "Moula-Ali",
+        "network": "telemetry",
+        "latitude": 17.454747,
+        "longitude": 78.55938,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "spatial_test",
+        "spatial_group": "telemetry-59dc6a0f89f275dd",
+        "ward_ids_2018": "relation/7852324",
+        "zone_ids_2018": "relation/7868233",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -20.942,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 4570,
+          "mean_level": -10.927,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.564944,
+          17.436722
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-5bc9b851c42be43c",
+        "station_id": "Nacharam (Mallapur)",
+        "name": "Nacharam (Mallapur)",
+        "network": "telemetry",
+        "latitude": 17.436722,
+        "longitude": 78.564944,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "telemetry-5bc9b851c42be43c",
+        "ward_ids_2018": "relation/7849315",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -25.026,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2799,
+          "mean_level": -17.668,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.553344,
+          17.431367
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-91be214865c73a15",
+        "station_id": "Nacharam_2",
+        "name": "Nacharam_2",
+        "network": "telemetry",
+        "latitude": 17.431367,
+        "longitude": 78.553344,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-e199d61869ee4e62",
+        "ward_ids_2018": "relation/7849315",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -2.245,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2401,
+          "mean_level": -2.365,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5607,
+          17.3778
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-5e8dde24da68238c",
+        "station_id": "Nagole_1",
+        "name": "Nagole_1",
+        "network": "telemetry",
+        "latitude": 17.3778,
+        "longitude": 78.5607,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "telemetry-5e8dde24da68238c",
+        "ward_ids_2018": "None",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -11.186,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2244,
+          "mean_level": -10.254,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5386,
+          17.4714
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-eaa70132c7c20f3e",
+        "station_id": "Neredmet",
+        "name": "Neredmet",
+        "network": "telemetry",
+        "latitude": 17.4714,
+        "longitude": 78.5386,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "telemetry-eaa70132c7c20f3e",
+        "ward_ids_2018": "relation/7858677",
+        "zone_ids_2018": "relation/7868233",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-20T00:00:00",
+          "value": -3.124,
+          "age_days": -264.0,
+          "freshness_status": "fresh",
+          "record_count": 2682,
+          "mean_level": -2.885,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5313,
+          17.3982
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-68345b524350c70c",
+        "station_id": "Ramanthapur_1",
+        "name": "Ramanthapur_1",
+        "network": "telemetry",
+        "latitude": 17.3982,
+        "longitude": 78.5313,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-532c6d8de9060b91",
+        "ward_ids_2018": "relation/7852446",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-09-28T00:00:00",
+          "value": -19.047,
+          "age_days": -211.0,
+          "freshness_status": "fresh",
+          "record_count": 2294,
+          "mean_level": -18.057,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4281,
+          17.464
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-51403f7cdf760188",
+        "station_id": "Shaktinagar  Moosapet",
+        "name": "Shaktinagar  Moosapet",
+        "network": "telemetry",
+        "latitude": 17.464,
+        "longitude": 78.4281,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "telemetry-51403f7cdf760188",
+        "ward_ids_2018": "relation/7858245",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -6.195,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 3317,
+          "mean_level": -5.584,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.444639,
+          17.511594
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-088669b908a2a7ad",
+        "station_id": "Shapur_2",
+        "name": "Shapur_2",
+        "network": "telemetry",
+        "latitude": 17.511594,
+        "longitude": 78.444639,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "telemetry-088669b908a2a7ad",
+        "ward_ids_2018": "relation/7852865",
+        "zone_ids_2018": "relation/7868233",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -8.729,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2977,
+          "mean_level": -7.355,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.50805556,
+          17.49388889
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-da05e1315b489ed2",
+        "station_id": "TSGWD_1374",
+        "name": "TSGWD_1374",
+        "network": "telemetry",
+        "latitude": 17.49388889,
+        "longitude": 78.50805556,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-09f020c88b32b801",
+        "ward_ids_2018": "relation/7858296",
+        "zone_ids_2018": "relation/7868233",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": null,
+          "value": null,
+          "age_days": null,
+          "freshness_status": "no_data",
+          "record_count": 0,
+          "mean_level": null,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.61111111,
+          17.46805556
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-8601d504ab7835c5",
+        "station_id": "TSGWD_1383",
+        "name": "TSGWD_1383",
+        "network": "telemetry",
+        "latitude": 17.46805556,
+        "longitude": 78.61111111,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-09f020c88b32b801",
+        "ward_ids_2018": "None",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": null,
+          "value": null,
+          "age_days": null,
+          "freshness_status": "no_data",
+          "record_count": 0,
+          "mean_level": null,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.39694444,
+          17.48111111
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-9e59ff241ebc513b",
+        "station_id": "TSGWD_1387",
+        "name": "TSGWD_1387",
+        "network": "telemetry",
+        "latitude": 17.48111111,
+        "longitude": 78.39694444,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-09f020c88b32b801",
+        "ward_ids_2018": "relation/7858404",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": null,
+          "value": null,
+          "age_days": null,
+          "freshness_status": "no_data",
+          "record_count": 0,
+          "mean_level": null,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5147,
+          17.5432
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-1bb05c5cfa323d79",
+        "station_id": "Thurkapally Gate",
+        "name": "Thurkapally Gate",
+        "network": "telemetry",
+        "latitude": 17.5432,
+        "longitude": 78.5147,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "telemetry-1bb05c5cfa323d79",
+        "ward_ids_2018": "relation/7849439",
+        "zone_ids_2018": "relation/7868233",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-20T00:00:00",
+          "value": -7.19,
+          "age_days": -264.0,
+          "freshness_status": "fresh",
+          "record_count": 3383,
+          "mean_level": -4.373,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5537,
+          17.3921
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-2186bab4f689ea1c",
+        "station_id": "Uppal Bhagayath",
+        "name": "Uppal Bhagayath",
+        "network": "telemetry",
+        "latitude": 17.3921,
+        "longitude": 78.5537,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "spatial_test",
+        "spatial_group": "telemetry-2186bab4f689ea1c",
+        "ward_ids_2018": "relation/7850118",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-20T00:00:00",
+          "value": 1.0,
+          "age_days": -264.0,
+          "freshness_status": "fresh",
+          "record_count": 1528,
+          "mean_level": -7.891,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.561852,
+          17.402075
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-7448917256de28a2",
+        "station_id": "Uppal Ghmc",
+        "name": "Uppal Ghmc",
+        "network": "telemetry",
+        "latitude": 17.402075,
+        "longitude": 78.561852,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "spatial_validation",
+        "spatial_group": "telemetry-7448917256de28a2",
+        "ward_ids_2018": "relation/7850095",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -14.279,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 4008,
+          "mean_level": -6.637,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5464,
+          17.40687
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-10cce7ee68e9a6d7",
+        "station_id": "Velugu Gutta-14",
+        "name": "Velugu Gutta-14",
+        "network": "telemetry",
+        "latitude": 17.40687,
+        "longitude": 78.5464,
+        "district": "MEDCHAL",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-e199d61869ee4e62",
+        "ward_ids_2018": "relation/7852446",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-08-30T00:00:00",
+          "value": -11.126,
+          "age_days": -182.0,
+          "freshness_status": "fresh",
+          "record_count": 710,
+          "mean_level": -7.282,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.579061,
+          17.338639
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-30006d53322ad35e",
+        "station_id": "Autonagar_1",
+        "name": "Autonagar_1",
+        "network": "telemetry",
+        "latitude": 17.338639,
+        "longitude": 78.579061,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-74b240e469f81cf6",
+        "ward_ids_2018": "relation/7850180",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -8.35,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 3370,
+          "mean_level": -19.024,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.536842,
+          17.331236
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-aa0b5215e6b59fdb",
+        "station_id": "Bhupesh Guptha Nagar Jillalguda",
+        "name": "Bhupesh Guptha Nagar Jillalguda",
+        "network": "telemetry",
+        "latitude": 17.331236,
+        "longitude": 78.536842,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-74b240e469f81cf6",
+        "ward_ids_2018": "relation/7850229",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -12.549,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 3474,
+          "mean_level": -10.327,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.336764,
+          17.483227
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-d119c5165be949e0",
+        "station_id": "Gopanpally",
+        "name": "Gopanpally",
+        "network": "telemetry",
+        "latitude": 17.483227,
+        "longitude": 78.336764,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "spatial_test",
+        "spatial_group": "manual-d92679e74a1500ae",
+        "ward_ids_2018": "relation/7853544",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -49.38,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2419,
+          "mean_level": -25.739,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.356611,
+          17.486861
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-7ee38c0a39b32de5",
+        "station_id": "Hafeezpet_1",
+        "name": "Hafeezpet_1",
+        "network": "telemetry",
+        "latitude": 17.486861,
+        "longitude": 78.356611,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-74b240e469f81cf6",
+        "ward_ids_2018": "relation/7853542",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -24.15,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 3075,
+          "mean_level": -20.121,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.38025,
+          17.32575
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-ed0ddfaf651fcd88",
+        "station_id": "Himayath Sagar",
+        "name": "Himayath Sagar",
+        "network": "telemetry",
+        "latitude": 17.32575,
+        "longitude": 78.38025,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "spatial_validation",
+        "spatial_group": "manual-0a2f60c018a4e408",
+        "ward_ids_2018": "relation/7848844",
+        "zone_ids_2018": "relation/7867623",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -17.414,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2187,
+          "mean_level": -14.528,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.43375,
+          17.313333
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-f3cbe67d9f400ca8",
+        "station_id": "Kattedan, Rajendranagar",
+        "name": "Kattedan, Rajendranagar",
+        "network": "telemetry",
+        "latitude": 17.313333,
+        "longitude": 78.43375,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-443e44408e7c2c78",
+        "ward_ids_2018": "relation/7849357",
+        "zone_ids_2018": "relation/7867623",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -14.847,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2794,
+          "mean_level": -11.861,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.534619,
+          17.338067
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-c182c1c4a33b4d12",
+        "station_id": "Kharmanghat",
+        "name": "Kharmanghat",
+        "network": "telemetry",
+        "latitude": 17.338067,
+        "longitude": 78.534619,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-07094388269e5690",
+        "ward_ids_2018": "relation/7861522",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -15.315,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2187,
+          "mean_level": -14.309,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.353056,
+          17.463472
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-a9f8df893a0b1c4a",
+        "station_id": "Kondapur_2",
+        "name": "Kondapur_2",
+        "network": "telemetry",
+        "latitude": 17.463472,
+        "longitude": 78.353056,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-079242bbe74c33d0",
+        "ward_ids_2018": "relation/7853545",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -100.345,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2878,
+          "mean_level": -67.903,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.387,
+          17.440889
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-37a73f592cea151d",
+        "station_id": "Madhapur_1",
+        "name": "Madhapur_1",
+        "network": "telemetry",
+        "latitude": 17.440889,
+        "longitude": 78.387,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-81639d2c360d9a05",
+        "ward_ids_2018": "relation/7853545",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -12.151,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 3043,
+          "mean_level": -9.639,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.566056,
+          17.355611
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-5e3b75b47f33e12b",
+        "station_id": "Mansoorabad_1",
+        "name": "Mansoorabad_1",
+        "network": "telemetry",
+        "latitude": 17.355611,
+        "longitude": 78.566056,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-07094388269e5690",
+        "ward_ids_2018": "None",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -19.897,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 3203,
+          "mean_level": -12.731,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.349053,
+          17.504006
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-6b120ca07a16d268",
+        "station_id": "Miyapur_1",
+        "name": "Miyapur_1",
+        "network": "telemetry",
+        "latitude": 17.504006,
+        "longitude": 78.349053,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-74b240e469f81cf6",
+        "ward_ids_2018": "relation/7853540",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -2.201,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2963,
+          "mean_level": -1.788,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.352764,
+          17.419303
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-fe12b6c0c4d9fc29",
+        "station_id": "Nanakramguda_1",
+        "name": "Nanakramguda_1",
+        "network": "telemetry",
+        "latitude": 17.419303,
+        "longitude": 78.352764,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "telemetry-fe12b6c0c4d9fc29",
+        "ward_ids_2018": "relation/7848824",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -41.855,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 3033,
+          "mean_level": -25.599,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.3885,
+          17.419833
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-5ac91b563be46cc3",
+        "station_id": "Raidurgam",
+        "name": "Raidurgam",
+        "network": "telemetry",
+        "latitude": 17.419833,
+        "longitude": 78.3885,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-fd8871eb438db0c1",
+        "ward_ids_2018": "relation/7853545",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -13.129,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 3181,
+          "mean_level": -10.42,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.581917,
+          17.315778
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-561d37ac87c51308",
+        "station_id": "Sahednagar Colony",
+        "name": "Sahednagar Colony",
+        "network": "telemetry",
+        "latitude": 17.315778,
+        "longitude": 78.581917,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-903665c482bcbab7",
+        "ward_ids_2018": "relation/7850230",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -5.408,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 3722,
+          "mean_level": -4.416,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.535333,
+          17.357417
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-87361ebd8548b1fe",
+        "station_id": "Saroornagar_1",
+        "name": "Saroornagar_1",
+        "network": "telemetry",
+        "latitude": 17.357417,
+        "longitude": 78.535333,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-e6d4e2d96b991d0c",
+        "ward_ids_2018": "relation/7861519",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -31.709,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2525,
+          "mean_level": -33.242,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.427694,
+          17.328778
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-ecafceb4e4865ba9",
+        "station_id": "Shivrampally",
+        "name": "Shivrampally",
+        "network": "telemetry",
+        "latitude": 17.328778,
+        "longitude": 78.427694,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "spatial_validation",
+        "spatial_group": "telemetry-542527bed251271c",
+        "ward_ids_2018": "relation/7848844",
+        "zone_ids_2018": "relation/7867623",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-08-29T00:00:00",
+          "value": -9.059,
+          "age_days": -181.0,
+          "freshness_status": "fresh",
+          "record_count": 1702,
+          "mean_level": -6.965,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.573611,
+          17.330822
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-30f310d0c7c34930",
+        "station_id": "Vanasthalipuram_1",
+        "name": "Vanasthalipuram_1",
+        "network": "telemetry",
+        "latitude": 17.330822,
+        "longitude": 78.573611,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-74b240e469f81cf6",
+        "ward_ids_2018": "relation/7850268",
+        "zone_ids_2018": "relation/7867620",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -12.846,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2898,
+          "mean_level": -9.644,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.416917,
+          17.365811
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-93dd9a5960a3f179",
+        "station_id": "Yerraboda",
+        "name": "Yerraboda",
+        "network": "telemetry",
+        "latitude": 17.365811,
+        "longitude": 78.416917,
+        "district": "RANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "telemetry-93dd9a5960a3f179",
+        "ward_ids_2018": "relation/7867249",
+        "zone_ids_2018": "relation/7867623",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -13.529,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 2290,
+          "mean_level": -11.831,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2645,
+          17.534833
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-cfab90d5d8d98424",
+        "station_id": "Patancheru S.O.",
+        "name": "Patancheru S.O.",
+        "network": "telemetry",
+        "latitude": 17.534833,
+        "longitude": 78.2645,
+        "district": "SANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "telemetry-cfab90d5d8d98424",
+        "ward_ids_2018": "None",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-26T00:00:00",
+          "value": -9.777,
+          "age_days": -270.0,
+          "freshness_status": "fresh",
+          "record_count": 3172,
+          "mean_level": -9.438,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.27027778,
+          17.52583333
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-48aa0baa93040ea8",
+        "station_id": "TSGWD_1654",
+        "name": "TSGWD_1654",
+        "network": "telemetry",
+        "latitude": 17.52583333,
+        "longitude": 78.27027778,
+        "district": "SANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "manual-005ba2c274addc1a",
+        "ward_ids_2018": "None",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": null,
+          "value": null,
+          "age_days": null,
+          "freshness_status": "no_data",
+          "record_count": 0,
+          "mean_level": null,
+          "trend_slope_m_per_year": null
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.275317,
+          17.522553
+        ]
+      },
+      "properties": {
+        "station_key": "telemetry-31f116e910a1f43a",
+        "station_id": "Tsiic Patancheru",
+        "name": "Tsiic Patancheru",
+        "network": "telemetry",
+        "latitude": 17.522553,
+        "longitude": 78.275317,
+        "district": "SANGA REDDY",
+        "mandal": "Unspecified Mandal",
+        "station_role": "development",
+        "spatial_group": "telemetry-31f116e910a1f43a",
+        "ward_ids_2018": "None",
+        "zone_ids_2018": "relation/7868278",
+        "measurement_reference": "signed telemetry; vertical reference unresolved",
+        "unit": "m",
+        "verification_limitations": [
+          "retrospective_availability_assumed",
+          "location_not_survey_confirmed",
+          "sensor_reference_unresolved"
+        ],
+        "latest_observation": {
+          "timestamp": "2026-11-27T00:00:00",
+          "value": -43.407,
+          "age_days": -271.0,
+          "freshness_status": "fresh",
+          "record_count": 970,
+          "mean_level": -11.992,
+          "trend_slope_m_per_year": -142.536
+        },
+        "forecast_metadata": {
+          "supported_horizons": [
+            6,
+            24,
+            168,
+            360,
+            720,
+            1440,
+            2160
+          ],
+          "horizon_unit": "hours",
+          "approved_model": "persistence",
+          "version": "phase4-v1",
+          "interval_widths_m": {
+            "0.8": 0.4640000000000022,
+            "0.9": 1.3499999999999943
+          }
+        },
+        "disclaimer": "Signed telemetry datum is unresolved. Manual readings indicate depth below ground level."
+      }
+    }
+  ]
+}

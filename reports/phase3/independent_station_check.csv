@@ -1,0 +1,58 @@
+manual_key,manual_id,survey_id,label,survey_village,km,name_match,first_seen,district_agrees,inside
+manual-bb4a64a6fcb6b295,1593,RR-4,Kuntloor,Kuntloor,141.1786438118688,True,2015-12-01 00:00:00,False,False
+manual-fde9b6898db1c036,1589,RR-7,Balapur (Leninnagar),Balapur (Leninnagar),63.21184824526126,True,2015-12-01 00:00:00,False,False
+manual-e089ddafaf9e1d3b,20220106,RR-50,Chegomma,Himayathsagar,0.0060432602886389165,False,2022-05-01 00:00:00,False,False
+manual-8eac147c45205a5f,20220315,RR-50,HIMAYATHSAGAR,Himayathsagar,215.04959204648807,True,2021-12-01 00:00:00,False,False
+manual-7f1f2e7c9863cc21,1613,RR-52,Moinabad,Moinabad,278.17333347191413,True,2007-05-01 00:00:00,False,False
+manual-d7c424cef01dd61d,1434,RR-53,Ulsaipalem,Rajender Nagar,0.03398404612104844,False,2015-04-01 00:00:00,False,True
+manual-2b7d507dc0b122cd,1614,RR-53,Rajender Nagar,Rajender Nagar,289.57244311878515,True,2009-04-01 00:00:00,False,False
+manual-316d4c8a44720a0e,20220004,RR-54,ARJUNI,Narsingi,0.008150032509286307,False,2022-06-01 00:00:00,False,False
+manual-aac61488c9620ad6,20220169,RR-54,Narsingi,Narsingi,112.78947334317917,True,2021-05-01 00:00:00,False,False
+manual-db6edaf3a4a3ed8e,20220305,RR-54,NARSINGI,Narsingi,255.69157917559193,True,2021-12-01 00:00:00,False,False
+manual-4d2405d8502caa99,20220486,RR-55,Rudrakshapalli,Serilingampally,0.004815077405986932,False,2022-05-01 00:00:00,False,True
+manual-b59f1291614774d9,20220747,RR-55,Serilingampally,Serilingampally,27.55377843586864,True,2024-08-01 00:00:00,True,True
+manual-a3ca58182a96353b,20220760,RR-56,Autonagar,Serilingampally(M),0.09614734155757701,False,2024-08-01 00:00:00,True,True
+manual-32f5290db71b624d,20220119,MMRI -2,JAGATHRAOPETA,Yapral,0.02717494978459697,False,2022-02-01 00:00:00,False,True
+manual-391aa73a2b47eed5,1375,MMRI -3,Nizampet,Nizampet,126.3863228999973,True,2015-11-01 00:00:00,False,False
+manual-9655d581f21f097d,20220120,MMRI -4,LAXMIPURAM KOMMAVARAM,Bachupally,0.008169208099361634,False,2022-02-01 00:00:00,False,False
+manual-311fc9e78d8c7314,20220195,MMRI -4,Bachupally,Bachupally,26.26780279253442,True,2024-08-01 00:00:00,True,True
+manual-ee48b471e94a9e77,1379,MMRI -6,Shambhirpur,"Shambipur
+",116.72339764785613,True,2015-11-01 00:00:00,False,False
+manual-ad6dc4e6b7e976c4,1830,MMRI -14,Cherlapally,Cherlapally,215.57120169804855,True,2015-05-01 00:00:00,False,False
+manual-45366ff78f9bba2e,1383,MMRI -14,Cherlapally,Cherlapally,99.989491818605,True,2015-11-01 00:00:00,False,False
+manual-5fdefb319ad4f262,20220137,MMRI -22,KORIVI,Malkajgiri,0.0043991809008820095,False,2022-02-01 00:00:00,False,True
+manual-197e83dfd1bc0382,1390,MMRI -22,Malkajgiri,Malkajgiri,112.82782766053741,True,2007-05-01 00:00:00,False,False
+manual-44a2b6801c7af0a2,20220765,MMRI -22,Malkajgiri,Malkajgiri,3.958829746970551,True,2024-08-01 00:00:00,True,True
+manual-197e83dfd1bc0382,1390,MMRI -23,Malkajgiri,Malkajgiri,114.98212752826981,True,2007-05-01 00:00:00,False,False
+manual-44a2b6801c7af0a2,20220765,MMRI -23,Malkajgiri,Malkajgiri,3.7652339436047293,True,2024-08-01 00:00:00,True,True
+manual-468f4208d66ba89a,1392,MMRI -24,Gundla pochampally,Gundlapochampally,136.76175321848123,True,2007-05-01 00:00:00,False,False
+manual-468f4208d66ba89a,1392,MMRI -28,Gundla pochampally,Gundlapochampally,136.76175321848123,True,2007-05-01 00:00:00,False,False
+manual-34bff1f99a62faa1,20220122,MMRI -29,UPPALAPADU,Chengicherla,0.026540108753298788,False,2022-02-01 00:00:00,False,False
+manual-06eaec0de35edb88,20220151,MMRI -30,CHINNAMUPPARAM,Medipalle,0.03423218153272074,False,2022-02-01 00:00:00,False,False
+manual-8aedea6f82e44f12,1397,MMRI -32,Jeedimetla,Jeedimetla,172.51346186660763,True,2015-11-01 00:00:00,False,False
+manual-13ee9823776b3e0e,20220762,MMRI -32,Jeedimetla,Jeedimetla,0.424329886817982,True,2024-08-01 00:00:00,True,True
+manual-8aedea6f82e44f12,1397,MMRI -34,Jeedimetla,Jeedimetla,172.51346186660763,True,2015-11-01 00:00:00,False,False
+manual-13ee9823776b3e0e,20220762,MMRI -34,Jeedimetla,Jeedimetla,0.424329886817982,True,2024-08-01 00:00:00,True,True
+manual-3b7b318b5d7e0c67,1400,MMRI -35,Pothaipally,Pothaipally,168.95289689819185,True,2015-12-01 00:00:00,False,False
+manual-a93c979699b575d9,1112,MMRI -38,Mallapur,Mallapur,84.84431823389629,True,2007-05-01 00:00:00,False,False
+manual-086a685974ee78c8,20220121,MMRI -38,MOTLATHIMMAPUR,Mallapur,0.012087786711072553,False,2022-02-01 00:00:00,False,True
+manual-71b536f3046b8543,20220189,MMRI -38,N.N Colony Kapra Sub Station,Mallapur,192.20024540949538,True,2021-11-01 00:00:00,False,False
+manual-99a931f7179b9e60,20220209,MMRI -38,MALLAPUR,Mallapur,98.34924813556327,True,2021-05-01 00:00:00,False,False
+manual-e35db652bb3f6ed0,1087,Hyd -2,S.R.Nagar,S.R.Nagar,108.86015657118969,True,2007-05-01 00:00:00,False,False
+manual-ef3944e7c68ec497,1054,Hyd -5,Jadaraopet,Bahadurpura,0.07048569530845156,False,2015-04-01 00:00:00,False,True
+manual-f1988eae7370c8fb,1091,Hyd -5,Bahadurpura,Bahadurpura,167.3247241578665,True,2009-04-01 00:00:00,False,False
+manual-1225eebb41b6e95c,20220731,Hyd -5,Bahadurpura,Bahadurpura,94.12038860003523,True,2024-08-01 00:00:00,False,False
+manual-f1988eae7370c8fb,1091,Hyd -6,Bahadurpura,Bahadurpura,166.67464143640106,True,2009-04-01 00:00:00,False,False
+manual-1225eebb41b6e95c,20220731,Hyd -6,Bahadurpura,Bahadurpura,93.02607988566706,True,2024-08-01 00:00:00,False,False
+manual-2af28290058cf4f1,1092,Hyd -7,Darul Shifa,Charminar,161.02083754087457,True,2007-05-01 00:00:00,False,False
+manual-0e1caec55741e34b,1097,Hyd -16,Nampally,Nampally,75.30201454408122,True,2007-05-01 00:00:00,False,False
+manual-370278745dffd3cd,20220654,Hyd -16,Nampally,Nampally,87.94035714995968,True,2023-04-01 00:00:00,False,False
+manual-0e1caec55741e34b,1097,Hyd -17,Nampally,Nampally,76.08229862254663,True,2007-05-01 00:00:00,False,False
+manual-370278745dffd3cd,20220654,Hyd -17,Nampally,Nampally,87.10356575101864,True,2023-04-01 00:00:00,False,False
+manual-a342c0d70dc2d8e6,1060,Hyd -18,Ambatipalli,Saidabad,0.017662536334016658,False,2007-09-01 00:00:00,False,True
+manual-3d9df2cf5dc235e5,1094,Hyd -19,Khairathabad,Khairathabad,173.39527620839883,True,2007-05-01 00:00:00,False,False
+manual-523b5795129388e8,1099,Hyd -24,Shaikpet,Shaikpet,95.6029640241975,True,2007-05-01 00:00:00,False,False
+manual-eb023c01deaeb658,3062,Hyd -25,"NIMH,Hasmathpet",Hasmathpet,96.86417837195185,True,2018-04-18 00:00:00,False,False
+manual-fe6d6358551f15bf,20220514,SRDY -2,KOTHAGUDEM,Sultanpur,0.002022422453686504,False,2022-08-01 00:00:00,False,False
+manual-acb5bc4ff9db56fb,1654,SRDY -64,Patancheruvu,Patancheruvu,231.45049763297567,True,2007-05-01 00:00:00,False,False
+manual-750ed9e8762f55c6,20220016,SRDY -78,TIRYANI,Ramachandrapuram,0.005017645268211878,False,2022-05-01 00:00:00,False,True

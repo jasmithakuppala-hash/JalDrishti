@@ -1,0 +1,1019 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "JalDrishti API \u2014 Urban Groundwater Intelligence & Simulation Platform",
+    "description": "Backend API powering the Government Authorities and Residential Community Portals for Hyderabad.",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/health": {
+      "get": {
+        "tags": [
+          "System"
+        ],
+        "summary": "Health Check",
+        "description": "Verify backend system status, frozen ML checkpoint, and database connections.",
+        "operationId": "health_check_api_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/forecasts/{station_key}": {
+      "get": {
+        "tags": [
+          "Forecasting Intelligence"
+        ],
+        "summary": "Get Station Forecast",
+        "description": "Generate multi-engine forecast: Numerical depth, Conformal intervals, Directional classification, Change detection.",
+        "operationId": "get_station_forecast_api_forecasts__station_key__get",
+        "parameters": [
+          {
+            "name": "station_key",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Unique station key (e.g. telemetry_HYD001 or manual_site)",
+              "title": "Station Key"
+            },
+            "description": "Unique station key (e.g. telemetry_HYD001 or manual_site)"
+          },
+          {
+            "name": "horizon",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "description": "Forecast horizon: 6h, 24h, 7d, 15d, 30d, 60d, 90d, 1m",
+              "default": "24h",
+              "title": "Horizon"
+            },
+            "description": "Forecast horizon: 6h, 24h, 7d, 15d, 30d, 60d, 90d, 1m"
+          },
+          {
+            "name": "origin",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "ISO timestamp for retrospective historical evaluation",
+              "title": "Origin"
+            },
+            "description": "ISO timestamp for retrospective historical evaluation"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/forecasts/history/{station_key}": {
+      "get": {
+        "tags": [
+          "Forecasting Intelligence"
+        ],
+        "summary": "Get Station History",
+        "description": "Retrieve verified historical observations for charting and trend analysis.",
+        "operationId": "get_station_history_api_forecasts_history__station_key__get",
+        "parameters": [
+          {
+            "name": "station_key",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Unique station identifier",
+              "title": "Station Key"
+            },
+            "description": "Unique station identifier"
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 1000,
+              "minimum": 1,
+              "default": 100,
+              "title": "Limit"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/gis/stations": {
+      "get": {
+        "tags": [
+          "Virtual Monitoring & GIS"
+        ],
+        "summary": "Get Stations Geojson",
+        "description": "GeoJSON FeatureCollection of verified 97 monitoring stations inside the 2018 GHMC boundary.",
+        "operationId": "get_stations_geojson_api_gis_stations_get",
+        "parameters": [
+          {
+            "name": "network",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "telemetry, manual, or omit for all",
+              "title": "Network"
+            },
+            "description": "telemetry, manual, or omit for all"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/gis/coverage-gaps": {
+      "get": {
+        "tags": [
+          "Virtual Monitoring & GIS"
+        ],
+        "summary": "Get Coverage Gaps",
+        "description": "Analyze spatial monitoring blind spots and coverage gaps across GHMC urban zones.",
+        "operationId": "get_coverage_gaps_api_gis_coverage_gaps_get",
+        "parameters": [
+          {
+            "name": "buffer_km",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "number",
+              "maximum": 10.0,
+              "minimum": 0.5,
+              "default": 2.0,
+              "title": "Buffer Km"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/gis/spatial-interpolation": {
+      "get": {
+        "tags": [
+          "Virtual Monitoring & GIS"
+        ],
+        "summary": "Evaluate Spatial Interpolation",
+        "description": "Spatial interpolation accuracy (IDW, Ordinary Kriging, RBF) across historical cross-sections.",
+        "operationId": "evaluate_spatial_interpolation_api_gis_spatial_interpolation_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/simulation/predefined-scenarios": {
+      "get": {
+        "tags": [
+          "Water Stress Simulation"
+        ],
+        "summary": "List Predefined Scenarios",
+        "description": "List standard hydro-meteorological and climate simulation scenarios.",
+        "operationId": "list_predefined_scenarios_api_simulation_predefined_scenarios_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/simulation/run": {
+      "post": {
+        "tags": [
+          "Water Stress Simulation"
+        ],
+        "summary": "Run Simulation",
+        "description": "Execute a physical water stress simulation scenario and compute station-wise drawdown & recommendations.",
+        "operationId": "run_simulation_api_simulation_run_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SimulationRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/vulnerability/indicators": {
+      "get": {
+        "tags": [
+          "Vulnerability & Early Warning"
+        ],
+        "summary": "Get Vulnerability Indicators",
+        "description": "Station-level and mandal-level groundwater vulnerability indicators and stress scores.",
+        "operationId": "get_vulnerability_indicators_api_vulnerability_indicators_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/vulnerability/aquifers": {
+      "get": {
+        "tags": [
+          "Vulnerability & Early Warning"
+        ],
+        "summary": "Get Aquifer Intelligence",
+        "description": "CGWB aquifer intelligence: Specific yield, weathered zone thickness, and transmissivity.",
+        "operationId": "get_aquifer_intelligence_api_vulnerability_aquifers_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/vulnerability/sensor-recommendations": {
+      "get": {
+        "tags": [
+          "Vulnerability & Early Warning"
+        ],
+        "summary": "Recommend Sensor Placements",
+        "description": "Multi-criteria optimal sensor placement recommendations for high-risk unmonitored zones.",
+        "operationId": "recommend_sensor_placements_api_vulnerability_sensor_recommendations_get",
+        "parameters": [
+          {
+            "name": "max_recommendations",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 50,
+              "minimum": 1,
+              "default": 15,
+              "title": "Max Recommendations"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/vulnerability/removal-restoration-experiment": {
+      "get": {
+        "tags": [
+          "Vulnerability & Early Warning"
+        ],
+        "summary": "Sensor Network Stress Experiment",
+        "description": "Evaluate network resilience by removing key stations and measuring interpolation error degradation.",
+        "operationId": "sensor_network_stress_experiment_api_vulnerability_removal_restoration_experiment_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/sustainability/rwh-potential": {
+      "post": {
+        "tags": [
+          "Sustainability & Economics"
+        ],
+        "summary": "Calculate Rwh Potential",
+        "description": "Calculate rainwater harvesting yield, tanker trips saved, and avoided financial cost.",
+        "operationId": "calculate_rwh_potential_api_sustainability_rwh_potential_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RWHPotentialRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/sustainability/pumping-energy": {
+      "post": {
+        "tags": [
+          "Sustainability & Economics"
+        ],
+        "summary": "Calculate Pumping Energy",
+        "description": "Calculate deep borewell electricity consumption, lift head loss penalty, and carbon footprint.",
+        "operationId": "calculate_pumping_energy_api_sustainability_pumping_energy_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PumpingEnergyRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/sustainability/colony-index": {
+      "post": {
+        "tags": [
+          "Sustainability & Economics"
+        ],
+        "summary": "Assess Colony Sustainability",
+        "description": "Assess residential society / RWA water sustainability index and alert classification.",
+        "operationId": "assess_colony_sustainability_api_sustainability_colony_index_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ColonySustainabilityRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/community/incidents": {
+      "post": {
+        "tags": [
+          "Community Engagement"
+        ],
+        "summary": "Submit Incident Report",
+        "description": "Submit a community groundwater incident (borewell failure, illegal tanker extraction, contamination).",
+        "operationId": "submit_incident_report_api_community_incidents_post",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/IncidentReportRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "Community Engagement"
+        ],
+        "summary": "List Incident Reports",
+        "description": "List recent community-reported water stress incidents.",
+        "operationId": "list_incident_reports_api_community_incidents_get",
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 200,
+              "minimum": 1,
+              "default": 50,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "locality",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Locality"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/community/advisories": {
+      "get": {
+        "tags": [
+          "Community Engagement"
+        ],
+        "summary": "Get Community Advisories",
+        "description": "Retrieve community groundwater bulletins translated into English, Telugu, Hindi, or Urdu.",
+        "operationId": "get_community_advisories_api_community_advisories_get",
+        "parameters": [
+          {
+            "name": "lang",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "description": "Target language: en (English), te (Telugu), hi (Hindi), ur (Urdu)",
+              "default": "en",
+              "title": "Lang"
+            },
+            "description": "Target language: en (English), te (Telugu), hi (Hindi), ur (Urdu)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/translation/translate": {
+      "get": {
+        "tags": [
+          "Translation"
+        ],
+        "summary": "Translate Text",
+        "description": "Direct translation lookup via Bhasini API with deterministic fallback dictionary.",
+        "operationId": "translate_text_api_translation_translate_get",
+        "parameters": [
+          {
+            "name": "text",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Text"
+            },
+            "example": "Rising Water Table"
+          },
+          {
+            "name": "target_lang",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "description": "Target language code: te, hi, ur, en",
+              "default": "te",
+              "title": "Target Lang"
+            },
+            "description": "Target language code: te, hi, ur, en"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ColonySustainabilityRequest": {
+        "properties": {
+          "community_population": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Community Population",
+            "example": 450
+          },
+          "borewell_count": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Borewell Count",
+            "example": 3
+          },
+          "avg_depth_mbgl": {
+            "type": "number",
+            "exclusiveMinimum": 0.0,
+            "title": "Avg Depth Mbgl",
+            "example": 18.5
+          },
+          "has_rwh": {
+            "type": "boolean",
+            "title": "Has Rwh",
+            "default": true,
+            "example": true
+          }
+        },
+        "type": "object",
+        "required": [
+          "community_population",
+          "borewell_count",
+          "avg_depth_mbgl"
+        ],
+        "title": "ColonySustainabilityRequest"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "IncidentReportRequest": {
+        "properties": {
+          "report_id": {
+            "type": "string",
+            "title": "Report Id",
+            "example": "INC_2026_001"
+          },
+          "reporter_type": {
+            "type": "string",
+            "title": "Reporter Type",
+            "description": "CITIZEN, RWA_MEMBER, MUNICIPAL_WARDEN",
+            "example": "RWA_MEMBER"
+          },
+          "locality": {
+            "type": "string",
+            "title": "Locality",
+            "example": "Madhapur"
+          },
+          "incident_type": {
+            "type": "string",
+            "title": "Incident Type",
+            "description": "BOREWELL_DRYOUT, TANKER_EXPLOITATION, CONTAMINATION, ILLEGAL_DRILLING",
+            "example": "BOREWELL_DRYOUT"
+          },
+          "description": {
+            "type": "string",
+            "title": "Description",
+            "example": "Society primary borewell depth dropped significantly, pump cycling dry."
+          },
+          "latitude": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Latitude",
+            "default": 17.4485,
+            "example": 17.4485
+          },
+          "longitude": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Longitude",
+            "default": 78.3908,
+            "example": 78.3908
+          }
+        },
+        "type": "object",
+        "required": [
+          "report_id",
+          "reporter_type",
+          "locality",
+          "incident_type",
+          "description"
+        ],
+        "title": "IncidentReportRequest"
+      },
+      "PumpingEnergyRequest": {
+        "properties": {
+          "daily_extraction_kl": {
+            "type": "number",
+            "exclusiveMinimum": 0.0,
+            "title": "Daily Extraction Kl",
+            "example": 20.0
+          },
+          "water_table_depth_mbgl": {
+            "type": "number",
+            "exclusiveMinimum": 0.0,
+            "title": "Water Table Depth Mbgl",
+            "example": 14.5
+          },
+          "pump_efficiency": {
+            "type": "number",
+            "maximum": 0.9,
+            "minimum": 0.3,
+            "title": "Pump Efficiency",
+            "default": 0.65,
+            "example": 0.65
+          }
+        },
+        "type": "object",
+        "required": [
+          "daily_extraction_kl",
+          "water_table_depth_mbgl"
+        ],
+        "title": "PumpingEnergyRequest"
+      },
+      "RWHPotentialRequest": {
+        "properties": {
+          "rooftop_area_sqm": {
+            "type": "number",
+            "exclusiveMinimum": 0.0,
+            "title": "Rooftop Area Sqm",
+            "example": 250.0
+          },
+          "runoff_coefficient": {
+            "type": "number",
+            "maximum": 1.0,
+            "minimum": 0.5,
+            "title": "Runoff Coefficient",
+            "default": 0.85,
+            "example": 0.85
+          },
+          "annual_rainfall_mm": {
+            "type": "number",
+            "exclusiveMinimum": 0.0,
+            "title": "Annual Rainfall Mm",
+            "default": 820.0,
+            "example": 820.0
+          }
+        },
+        "type": "object",
+        "required": [
+          "rooftop_area_sqm"
+        ],
+        "title": "RWHPotentialRequest"
+      },
+      "SimulationRequest": {
+        "properties": {
+          "scenario_id": {
+            "type": "string",
+            "title": "Scenario Id",
+            "example": "custom_sim_01"
+          },
+          "scenario_type": {
+            "type": "string",
+            "title": "Scenario Type",
+            "description": "rainfall_deficit, drought, extraction_increase, urbanisation, rwh_intervention, sensor_network",
+            "example": "rainfall_deficit"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name",
+            "example": "Summer Monsoon 30% Deficit"
+          },
+          "description": {
+            "type": "string",
+            "title": "Description",
+            "default": "",
+            "example": "Simulating prolonged monsoon deficit in western IT corridor"
+          },
+          "duration_months": {
+            "type": "integer",
+            "maximum": 24.0,
+            "minimum": 1.0,
+            "title": "Duration Months",
+            "default": 6,
+            "example": 6
+          },
+          "parameters": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Parameters",
+            "example": {
+              "deficit_pct": 30.0
+            }
+          }
+        },
+        "type": "object",
+        "required": [
+          "scenario_id",
+          "scenario_type",
+          "name"
+        ],
+        "title": "SimulationRequest"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

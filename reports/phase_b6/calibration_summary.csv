@@ -1,0 +1,9 @@
+horizon,monitored_model,spatial_model,mae_m,rmse_m,gain_vs_pers_pct,r2_delta,hw_90_m,hw_80_m,coverage_90_pct,coverage_80_pct
+6h,HuberRegressor,Persistence,0.206,0.7784,18.54,0.2951,0.2697,0.2023,85.93,70.63
+24h,LGBMRegressor_L1,Persistence,0.2697,1.0819,7.67,0.0421,0.3958,0.2969,87.97,74.49
+7d,LGBMRegressor_L1,HuberRegressor,0.6387,2.0756,9.02,0.0263,1.3066,0.9799,90.17,81.79
+15d,LGBMRegressor_L1,LGBMRegressor_L1,1.1029,3.1312,7.87,0.0489,1.9081,1.431,89.26,78.91
+30d,LGBMRegressor_L1,LGBMRegressor_L1,1.8414,4.3222,3.37,0.092,3.3041,2.4781,88.9,73.67
+60d,Persistence,Persistence,2.8476,5.7657,0.0,-0.0062,7.6847,5.7635,93.03,85.25
+90d,CatBoostRegressor_L1,Persistence,3.6187,6.4166,1.75,0.2012,5.5229,4.1421,84.08,64.97
+1m,HuberRegressor,Persistence,3.476,9.749,17.51,0.089,3.6113,2.7084,84.76,70.48

@@ -1,0 +1,17 @@
+horizon,split,algorithm,interval_coverage_80,interval_coverage_90,interval_width,hw_80,hw_90,sample_count
+6h,test,Persistence,80.02,88.78,0.7562,0.196,0.3781,58765
+6h,spatial_test,Persistence,80.02,85.8,0.7562,0.298,0.3781,3494
+24h,test,Persistence,80.0,89.5,1.02,0.2462,0.51,58630
+24h,spatial_test,Persistence,80.0,83.62,1.02,0.4322,0.51,3485
+7d,test,Persistence,80.01,91.14,3.271,0.666,1.6355,2076
+7d,spatial_test,Persistence,79.82,84.21,3.271,1.3172,1.6355,114
+15d,test,Persistence,79.99,90.83,4.9226,1.173,2.4613,2039
+15d,spatial_test,Persistence,80.17,77.59,4.9226,2.713,2.4613,116
+30d,test,Persistence,79.97,92.0,9.1026,2.0246,4.5513,1937
+30d,spatial_test,Persistence,80.18,79.28,9.1026,4.711,4.5513,111
+60d,test,Persistence,79.98,93.03,15.3694,3.5976,7.6847,1708
+60d,spatial_test,Persistence,80.2,72.28,15.3694,9.653,7.6847,101
+90d,test,Persistence,80.0,92.48,19.542,4.704,9.771,1570
+90d,spatial_test,Persistence,80.23,73.26,19.542,12.025,9.771,86
+1m,test,Persistence,80.0,82.86,10.74,4.328,5.37,105
+1m,spatial_test,Persistence,75.0,100.0,10.74,0.426,5.37,4

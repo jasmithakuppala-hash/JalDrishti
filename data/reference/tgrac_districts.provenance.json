@@ -1,0 +1,10 @@
+{
+  "publisher": "Telangana Remote Sensing Applications Centre",
+  "layer": "TGIIC_Folder/BaseLayers/MapServer/2",
+  "url": "https://tgrac.telangana.gov.in/arcgis/rest/services/TGIIC_Folder/BaseLayers/MapServer/2/query",
+  "query": {"where":"1=1","outFields":"Dist_Name","returnGeometry":"true","outSR":4326,"maxAllowableOffset":0.00005,"f":"json"},
+  "retrieved_on": "2026-11-28",
+  "sha256": "e62a4c213065829ea9163dfa75e30304080cfa2c5210b30f3b90f960b22013fa",
+  "features": 33,
+  "notes": "Layer vintage unspecified. Coordinates generalized by the service at the requested tolerance in degrees. Use for district plausibility. It contains older Warangal Rural / Urban labels. Boundary proximity, administrative renaming and survey error require independent review."
+}

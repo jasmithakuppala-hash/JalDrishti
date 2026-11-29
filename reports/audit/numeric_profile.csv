@@ -1,0 +1,27 @@
+file,field,numeric,minimum,maximum,negative,zeros,unparsed_tokens
+ground_water_level_manual_monthly_telangna_2007_2026.csv,"Well Depth, m",188877,15.0,160.0,0,0,{}
+ground_water_level_manual_monthly_telangna_2007_2026.csv,Water Level in mbgl,188850,-0.73,102.5,5,218,"{"""": 22, "" "": 1, ""-"": 1, ""?"": 1, ""Dry"": 2}"
+gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv,Groundwater Level Telemetry 6 Hourly (meter),2988251,-3014.61,84464.44,2745391,168,"{""NaN"": 255}"
+gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv,Groundwater Level Telemetry 6 Hourly (meter),755015,-106.671,2839585.5,738905,15,{}
+open-meteo-17.40N78.46E505m.csv,precipitation_sum (mm),7266,0.0,82.7,0,4071,{}
+open-meteo-17.40N78.46E505m.csv,temperature_2m_max (°C),7266,20.1,41.7,0,0,{}
+open-meteo-17.40N78.46E505m.csv,temperature_2m_min (°C),7266,9.8,30.8,0,0,{}
+open-meteo-17.40N78.46E505m.csv,et0_fao_evapotranspiration (mm),7266,0.61,10.83,0,0,{}
+rainfall_districtwise_daily_imd.csv,Daily Actual,72016,0.0,231.9,0,45764,{}
+rainfall_districtwise_daily_imd.csv,Daily Normal,72016,0.0,246.6,0,6921,{}
+rainfall_districtwise_daily_imd.csv,"Weekly 
+Actual",72016,0.0,407.6,0,28977,{}
+rainfall_districtwise_daily_imd.csv,Weekly Normal,72016,0.0,296.3,0,2745,{}
+rainfall_districtwise_daily_imd.csv,Cumulative Actual,72016,0.0,3193.1,0,6788,{}
+rainfall_districtwise_daily_imd.csv,Cumulative Normal,72016,0.0,4490.6,0,33,{}
+rainfall_districtwise_daily_imd.csv,Monthly Acutual,72016,0.0,928.3,0,16112,{}
+rainfall_districtwise_daily_imd.csv,Monthly Normal,72016,0.0,976.3,0,491,{}
+rainfall_tel_hr_telangana_sw_ts_2021_2025.csv,Telemetry Hourly Rainfall (mm),72223,-448.5,3406.0,19,0,{}
+rainfall_tel_hr_telangana_sw_ts_2026_2030.csv,Telemetry Hourly Rainfall (mm),37430,-438.5,525.0,6,0,{}
+Telangana_combined_weather_data.csv,Rain (mm),445212,0.0,618.5,0,340367,{}
+Telangana_combined_weather_data.csv,Min Temp (°C),445212,0.0,35.3,0,1,{}
+Telangana_combined_weather_data.csv,Max Temp (°C),445212,-1.0,47.2,2,0,{}
+Telangana_combined_weather_data.csv,Min Humidity (%),445212,-1.0,99.9,5,27,{}
+Telangana_combined_weather_data.csv,Max Humidity (%),445212,0.0,100.0,0,22,{}
+Telangana_combined_weather_data.csv,Min Wind Speed (Kmph),445212,0.0,28.8,0,394678,{}
+Telangana_combined_weather_data.csv,Max Wind Speed (Kmph),445212,0.0,69.9,0,22107,{}

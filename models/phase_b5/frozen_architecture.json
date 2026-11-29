@@ -1,0 +1,227 @@
+{
+  "frozen_at": "2026-11-28T23:42:00+05:30",
+  "project": "JalDrishti",
+  "phase": "Phase B5 Final Frozen Production Architecture",
+  "advisory_semantics": {
+    "telemetry": "Increasing / Decreasing Measurement (Transducer reading only; vertical geodetic benchmark unsurveyed)",
+    "manual": "Rising / Falling Water Table (True Depth-to-Water-Level below ground surface)"
+  },
+  "horizons": {
+    "telemetry_6": {
+      "lead_hours": 6,
+      "lead_label": "6h",
+      "network": "telemetry",
+      "threshold_m": 0.05,
+      "feature_count": 81,
+      "training_samples": 45141,
+      "training_stations": 557,
+      "numerical_engine": {
+        "model": "Persistence",
+        "formula": "y(t + 6h) = y(t)",
+        "config_path": "models/phase4/approved.json",
+        "conformal_90_width_m": 0.7562
+      },
+      "directional_classifier": {
+        "model": "HistGradientBoostingClassifier",
+        "artifact_path": "models/phase_b/clf_telemetry_6_HistGradientBoostingClassifier.joblib",
+        "classes": ["Decreasing Measurement", "Stable", "Increasing Measurement"]
+      },
+      "event_detector": {
+        "model": "B5_Dedicated_Event_Detector",
+        "artifact_path": "models/phase_b5/event_detector_6h.joblib",
+        "probability_threshold": 0.35,
+        "operational_status": "ENABLED",
+        "rationale": "High verified skill (Youden J = 0.5752, ROC-AUC = 87.90%)"
+      }
+    },
+    "telemetry_24": {
+      "lead_hours": 24,
+      "lead_label": "24h",
+      "network": "telemetry",
+      "threshold_m": 0.10,
+      "feature_count": 81,
+      "training_samples": 45410,
+      "training_stations": 557,
+      "numerical_engine": {
+        "model": "Persistence",
+        "formula": "y(t + 24h) = y(t)",
+        "config_path": "models/phase4/approved.json",
+        "conformal_90_width_m": 1.0200
+      },
+      "directional_classifier": {
+        "model": "HistGradientBoostingClassifier",
+        "artifact_path": "models/phase_b/clf_telemetry_24_HistGradientBoostingClassifier.joblib",
+        "classes": ["Decreasing Measurement", "Stable", "Increasing Measurement"]
+      },
+      "event_detector": {
+        "model": "B5_Dedicated_Event_Detector",
+        "artifact_path": "models/phase_b5/event_detector_24h.joblib",
+        "probability_threshold": 0.35,
+        "operational_status": "ENABLED",
+        "rationale": "High verified skill (Youden J = 0.5566, ROC-AUC = 86.57%)"
+      }
+    },
+    "telemetry_168": {
+      "lead_hours": 168,
+      "lead_label": "7d",
+      "network": "telemetry",
+      "threshold_m": 0.25,
+      "feature_count": 81,
+      "training_samples": 45382,
+      "training_stations": 556,
+      "numerical_engine": {
+        "model": "Persistence",
+        "formula": "y(t + 7d) = y(t)",
+        "config_path": "models/phase4/approved.json",
+        "conformal_90_width_m": 3.2710
+      },
+      "directional_classifier": {
+        "model": "HistGradientBoostingClassifier",
+        "artifact_path": "models/phase_b/clf_telemetry_168_HistGradientBoostingClassifier.joblib",
+        "classes": ["Decreasing Measurement", "Stable", "Increasing Measurement"]
+      },
+      "event_detector": {
+        "model": "B5_Dedicated_Event_Detector",
+        "artifact_path": "models/phase_b5/event_detector_7d.joblib",
+        "probability_threshold": 0.35,
+        "operational_status": "ENABLED",
+        "rationale": "High verified skill (Youden J = 0.4430, ROC-AUC = 83.30%)"
+      }
+    },
+    "telemetry_360": {
+      "lead_hours": 360,
+      "lead_label": "15d",
+      "network": "telemetry",
+      "threshold_m": 0.50,
+      "feature_count": 81,
+      "training_samples": 44597,
+      "training_stations": 556,
+      "numerical_engine": {
+        "model": "Persistence",
+        "formula": "y(t + 15d) = y(t)",
+        "config_path": "models/phase4/approved.json",
+        "conformal_90_width_m": 4.9226
+      },
+      "directional_classifier": {
+        "model": "B5_Hydrological_MoE",
+        "artifact_path": "models/phase_b5/moe_15d.joblib",
+        "classes": ["Decreasing Measurement", "Stable", "Increasing Measurement"]
+      },
+      "event_detector": {
+        "model": "B5_Dedicated_Event_Detector",
+        "artifact_path": "models/phase_b5/event_detector_15d.joblib",
+        "probability_threshold": 0.35,
+        "operational_status": "ENABLED",
+        "rationale": "High verified skill (Youden J = 0.4579, ROC-AUC = 83.66%)"
+      }
+    },
+    "telemetry_720": {
+      "lead_hours": 720,
+      "lead_label": "30d",
+      "network": "telemetry",
+      "threshold_m": 0.75,
+      "feature_count": 81,
+      "training_samples": 45304,
+      "training_stations": 556,
+      "numerical_engine": {
+        "model": "Persistence",
+        "formula": "y(t + 30d) = y(t)",
+        "config_path": "models/phase4/approved.json",
+        "conformal_90_width_m": 9.1026
+      },
+      "directional_classifier": {
+        "model": "B5_Joint_MultiTask",
+        "artifact_path": "models/phase_b5/joint_multitask_30d.joblib",
+        "classes": ["Decreasing Measurement", "Stable", "Increasing Measurement"]
+      },
+      "event_detector": {
+        "model": "B5_Dedicated_Event_Detector",
+        "artifact_path": "models/phase_b5/event_detector_30d.joblib",
+        "probability_threshold": 0.35,
+        "operational_status": "ENABLED",
+        "rationale": "High verified skill (Youden J = 0.4413, ROC-AUC = 82.89%)"
+      }
+    },
+    "telemetry_1440": {
+      "lead_hours": 1440,
+      "lead_label": "60d",
+      "network": "telemetry",
+      "threshold_m": 1.00,
+      "feature_count": 81,
+      "training_samples": 42096,
+      "training_stations": 556,
+      "numerical_engine": {
+        "model": "Persistence",
+        "formula": "y(t + 60d) = y(t)",
+        "config_path": "models/phase4/approved.json",
+        "conformal_90_width_m": 15.3694
+      },
+      "directional_classifier": {
+        "model": "B5_Hierarchical_Tuned_Soft",
+        "artifact_path": "models/phase_b5/hierarchical_stage1_60d.joblib",
+        "classes": ["Decreasing Measurement", "Stable", "Increasing Measurement"]
+      },
+      "event_detector": {
+        "model": "B5_Dedicated_Event_Detector",
+        "artifact_path": "models/phase_b5/event_detector_60d.joblib",
+        "probability_threshold": 0.35,
+        "operational_status": "DISABLED_FOR_SPATIAL_EXTRAPOLATION",
+        "rationale": "Spatial ROC-AUC drops to 42.20% (worse than random guessing due to micro-watershed pumping drift). Automated alerts disabled to prevent false alarms."
+      }
+    },
+    "telemetry_2160": {
+      "lead_hours": 2160,
+      "lead_label": "90d",
+      "network": "telemetry",
+      "threshold_m": 1.50,
+      "feature_count": 81,
+      "training_samples": 42381,
+      "training_stations": 554,
+      "numerical_engine": {
+        "model": "Persistence",
+        "formula": "y(t + 90d) = y(t)",
+        "config_path": "models/phase4/approved.json",
+        "conformal_90_width_m": 19.5420
+      },
+      "directional_classifier": {
+        "model": "B5_Hierarchical_Tuned_Soft",
+        "artifact_path": "models/phase_b5/hierarchical_stage1_90d.joblib",
+        "classes": ["Decreasing Measurement", "Stable", "Increasing Measurement"]
+      },
+      "event_detector": {
+        "model": "B5_Dedicated_Event_Detector",
+        "artifact_path": "models/phase_b5/event_detector_90d.joblib",
+        "probability_threshold": 0.35,
+        "operational_status": "DISABLED_FOR_SPATIAL_EXTRAPOLATION",
+        "rationale": "Spatial ROC-AUC drops to 27.05% (negative informedness J = -0.0303). Automated alerts disabled."
+      }
+    },
+    "manual_1": {
+      "lead_months": 1,
+      "lead_label": "1m",
+      "network": "manual",
+      "threshold_m": 0.50,
+      "feature_count": 81,
+      "training_samples": 177698,
+      "training_stations": 1451,
+      "numerical_engine": {
+        "model": "Persistence",
+        "formula": "y(t + 1m) = y(t)",
+        "config_path": "models/phase4/approved.json",
+        "conformal_90_width_m": 10.7400
+      },
+      "directional_classifier": {
+        "model": "CatBoostClassifier",
+        "artifact_path": "models/phase_b/clf_manual_1_CatBoostClassifier.joblib",
+        "classes": ["Falling Water Table", "Stable", "Rising Water Table"]
+      },
+      "event_detector": {
+        "model": "B5_Dedicated_Event_Detector",
+        "artifact_path": "models/phase_b5/event_detector_1m.joblib",
+        "probability_threshold": 0.35,
+        "operational_status": "DISABLED_FOR_SPATIAL_EXTRAPOLATION",
+        "rationale": "Evaluated on N=4 spatial points where 100% recall was accompanied by 100% false positive rate (Youden J = 0.0000, identical to Always-Positive dummy baseline). Automated alerts disabled."
+      }
+    }
+  }
+}

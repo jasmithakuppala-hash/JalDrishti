@@ -1,0 +1,11 @@
+lead_hours,feature_set,num_features,balanced_accuracy,macro_f1
+24,full_suite,42,61.98,58.76
+24,minus_weather_climate,27,61.69,58.6
+24,minus_station_normalized,39,60.86,57.96
+24,minus_calendar_seasonality,31,61.48,58.65
+24,minus_autoregressive_lags,34,44.69,41.09
+720,full_suite,42,62.04,58.3
+720,minus_weather_climate,27,62.08,58.13
+720,minus_station_normalized,39,58.68,55.69
+720,minus_calendar_seasonality,31,55.47,53.63
+720,minus_autoregressive_lags,34,59.99,53.81

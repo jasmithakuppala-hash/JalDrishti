@@ -1,0 +1,17 @@
+network,lead,track,scope,model,mean_fold_mae
+manual,1,A,regional,ridge,6.572054378071707
+manual,1,B,baseline,seasonal_with_persistence,2.6765131578947368
+telemetry,6,A,regional,RF,6.981366622489871
+telemetry,6,B,baseline,persistence,0.3185267548234152
+telemetry,24,A,regional,XGB,7.106495161442268
+telemetry,24,B,baseline,persistence,0.3063109756561069
+telemetry,168,A,regional,ridge,7.101073227829012
+telemetry,168,B,baseline,persistence,0.9290700961770877
+telemetry,360,A,regional,RF,7.043593539521147
+telemetry,360,B,baseline,persistence,1.3679309309430545
+telemetry,720,A,regional,RF,6.941802136957353
+telemetry,720,B,regional,RF,2.339532029427866
+telemetry,1440,A,regional,CatBoost,6.849914301687686
+telemetry,1440,B,regional,HGB,3.0085502008783713
+telemetry,2160,A,regional,RF,6.666318259651472
+telemetry,2160,B,city,CatBoost,3.608361307836299

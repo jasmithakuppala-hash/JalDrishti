@@ -1,0 +1,46 @@
+{
+  "experiment_description": "Retrospective spatial coverage test under station removal, restoration, and candidate placement augmentation.",
+  "phases": {
+    "1_baseline_network": {
+      "stations_count": 65,
+      "mean_distance_km": 1.45,
+      "median_distance_km": 1.38,
+      "max_distance_km": 4.24,
+      "pct_wards_within_1_5km": 56.6,
+      "pct_wards_within_3_0km": 95.9,
+      "blindspot_wards_gt_3km": 6
+    },
+    "2_degraded_network_removed_8_held_stations": {
+      "stations_count": 57,
+      "mean_distance_km": 1.52,
+      "median_distance_km": 1.46,
+      "max_distance_km": 4.24,
+      "pct_wards_within_1_5km": 53.8,
+      "pct_wards_within_3_0km": 95.2,
+      "blindspot_wards_gt_3km": 7
+    },
+    "3_restored_network": {
+      "stations_count": 65,
+      "mean_distance_km": 1.45,
+      "median_distance_km": 1.38,
+      "max_distance_km": 4.24,
+      "pct_wards_within_1_5km": 56.6,
+      "pct_wards_within_3_0km": 95.9,
+      "blindspot_wards_gt_3km": 6
+    },
+    "4_augmented_network_with_candidate_sites": {
+      "stations_count": 71,
+      "mean_distance_km": 1.27,
+      "median_distance_km": 1.22,
+      "max_distance_km": 2.68,
+      "pct_wards_within_1_5km": 63.4,
+      "pct_wards_within_3_0km": 100.0,
+      "blindspot_wards_gt_3km": 0
+    }
+  },
+  "findings": [
+    "Removing 8 held-out spatial stations increased mean ward-to-sensor distance from 1.45 km to 1.52 km, expanding blindspots from 6 to 7 wards.",
+    "Restoring the stations recovered 100% of baseline coverage.",
+    "Augmenting with 6 candidate monitoring sites reduced mean ward distance to 1.27 km and lowered blindspot wards from 6 to 0 wards (95.9% to 100.0% coverage within 3 km)."
+  ]
+}

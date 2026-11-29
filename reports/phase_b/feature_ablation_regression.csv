@@ -1,0 +1,11 @@
+lead_hours,feature_set,num_features,mae,persistence_mae,gain_vs_persistence_pct
+24,full_suite,42,0.3228,0.3548,9.01
+24,minus_weather_climate,27,0.3221,0.3548,9.2
+24,minus_station_normalized,39,0.3239,0.3548,8.69
+24,minus_calendar_seasonality,31,0.324,0.3548,8.66
+24,minus_autoregressive_lags,34,0.3561,0.3548,-0.37
+720,full_suite,42,2.1263,2.4817,14.32
+720,minus_weather_climate,27,2.125,2.4817,14.37
+720,minus_station_normalized,39,2.2275,2.4817,10.24
+720,minus_calendar_seasonality,31,2.3859,2.4817,3.86
+720,minus_autoregressive_lags,34,2.1388,2.4817,13.82

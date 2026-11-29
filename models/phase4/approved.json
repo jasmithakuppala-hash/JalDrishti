@@ -1,0 +1,37 @@
+{
+  "freeze_sha256": "44cc85df70595771b86761188df702ffff35a95a1c0a26a2ec034f8d44e72342",
+  "methods": {
+    "manual_1": {
+      "method": "persistence",
+      "insufficient_validation": true
+    },
+    "telemetry_6": {
+      "method": "persistence",
+      "insufficient_validation": false
+    },
+    "telemetry_24": {
+      "method": "persistence",
+      "insufficient_validation": false
+    },
+    "telemetry_168": {
+      "method": "persistence",
+      "insufficient_validation": false
+    },
+    "telemetry_360": {
+      "method": "persistence",
+      "insufficient_validation": false
+    },
+    "telemetry_720": {
+      "method": "persistence",
+      "insufficient_validation": false
+    },
+    "telemetry_1440": {
+      "method": "persistence",
+      "insufficient_validation": false
+    },
+    "telemetry_2160": {
+      "method": "persistence",
+      "insufficient_validation": false
+    }
+  }
+}

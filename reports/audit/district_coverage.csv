@@ -1,0 +1,910 @@
+state,district,rows,numeric_readings,station_ids,start,end,days,file
+Telangana,ADILABAD,3343,3343,26,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,BHADRADRI,8274,8274,88,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,BHUPALPALLY,5233,5233,48,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,HANUMAKONDA,2918,2918,18,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,HYDERABAD,3481,3480,35,2007-05-01 00:00:00,2026-05-01 00:00:00,228,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,Hanumakonda,423,423,8,2022-01-01 00:00:00,2026-05-01 00:00:00,53,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,JAGITYAL,5919,5919,41,2007-05-01 00:00:00,2026-05-01 00:00:00,228,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,JANGAON,4642,4642,37,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,JOGULAMBA(GADWAL),3355,3354,31,2007-05-01 00:00:00,2026-05-01 00:00:00,228,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,KAMAREDDY,8240,8240,72,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,KARIMNAGAR,3560,3558,26,2007-05-01 00:00:00,2026-05-01 00:00:00,228,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,KHAMMAM,7127,7125,67,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,KUMURAM BHEEM,3802,3801,32,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,MAHABUBABAD,6747,6747,64,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,MAHABUBNAGAR,5110,5110,50,2007-05-01 00:00:00,2026-05-01 00:00:00,228,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,MANCHERIAL,3330,3330,25,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,MEDAK,6620,6620,61,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,MEDCHAL,5138,5136,63,2007-05-01 00:00:00,2026-05-01 00:00:00,228,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,MULUGU,4152,4152,46,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,NAGARKURNOOL,6192,6192,64,2007-05-01 00:00:00,2026-05-01 00:00:00,228,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,NALGONDA,13894,13891,144,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,NARAYANPET,3168,3168,30,2007-05-01 00:00:00,2026-05-01 00:00:00,227,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,NIRMAL,4888,4888,42,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,NIZAMABAD,10102,10102,84,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,Nizamabad,194,194,6,2021-05-01 00:00:00,2026-05-01 00:00:00,33,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,PEDDAPALLY,3541,3541,33,2007-05-01 00:00:00,2026-05-01 00:00:00,228,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,RANGAREDDY,8428,8425,89,2007-05-01 00:00:00,2026-05-01 00:00:00,228,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,Rangareddy,107,107,2,2021-11-01 00:00:00,2026-05-01 00:00:00,54,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,SANGAREDDY,7814,7814,93,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,SIDDIPET,8480,8478,71,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,SIRCILLA,4596,4594,39,2007-05-01 00:00:00,2026-05-01 00:00:00,228,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,SURYAPET,5677,5677,53,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,VIKARABAD,5667,5665,40,2007-05-01 00:00:00,2026-05-01 00:00:00,228,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,Vikarabad,1696,1691,34,2022-01-01 00:00:00,2026-05-01 00:00:00,52,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,WANAPARTHY,3123,3123,30,2007-05-01 00:00:00,2026-05-01 00:00:00,228,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,WARANGAL,4050,4049,26,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,YADADRI,5846,5846,51,2007-05-01 00:00:00,2026-05-01 00:00:00,229,ground_water_level_manual_monthly_telangna_2007_2026.csv
+Telangana,ADILABAD,43285,43285,13,2021-01-18 15:00:00,2025-12-31 18:00:00,1771,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,BHADRADRI,163987,163987,40,2021-02-02 03:00:00,2025-12-31 18:00:00,1760,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,BHUPALPALLY,100828,100828,25,2021-02-02 15:00:00,2025-12-31 18:00:00,1780,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,HYDERABAD,62518,62518,40,2024-01-27 10:43:00,2025-12-31 18:00:00,651,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,JAGITYAL,72302,72302,21,2021-02-02 15:00:00,2025-12-31 18:00:00,1780,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,JANGAON,63848,63848,16,2021-01-01 03:00:00,2025-12-31 18:00:00,1808,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,JOGULAMBA(GADWAL),38454,38454,15,2021-02-02 15:00:00,2025-12-31 18:00:00,1751,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,KAMAREDDY,178982,178982,47,2021-01-01 03:00:00,2025-12-31 18:00:00,1812,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,KARIMNAGAR,44139,44139,13,2021-02-02 03:00:00,2025-12-31 18:00:00,1756,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,KHAMMAM,118435,118435,31,2021-01-01 03:00:00,2025-12-31 18:00:00,1811,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,KUMURAM BHEEM,55161,55161,14,2021-02-02 03:00:00,2025-12-31 18:00:00,1758,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,MAHABUBABAD,129336,129336,34,2021-01-01 03:00:00,2025-12-31 18:00:00,1792,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,MAHBUBNAGAR,63867,63867,24,2021-02-02 03:00:00,2025-12-31 18:00:00,1751,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,MANCHERIAL,45743,45743,12,2021-02-02 03:00:00,2025-12-31 18:00:00,1755,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,MEDAK,92218,92218,29,2021-02-02 15:00:00,2025-12-31 18:00:00,1757,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,MEDCHAL,102646,102646,43,2021-01-01 03:00:00,2025-12-31 18:00:00,1812,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,MULUGU,67721,67721,22,2021-02-02 15:00:00,2025-12-31 18:00:00,1760,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,NAGARKURNOOL,91087,90832,33,2021-01-01 03:00:00,2025-12-31 18:00:00,1812,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,NALGONDA,237733,237733,71,2021-01-01 03:00:00,2025-12-31 18:00:00,1812,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,NARAYANPET,46579,46579,15,2021-01-01 03:00:00,2025-12-31 18:00:00,1759,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,NIRMAL,105084,105084,29,2021-01-29 03:00:00,2025-12-31 18:00:00,1761,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,NIZAMABAD,124042,124042,37,2021-02-01 15:00:00,2025-12-31 18:00:00,1751,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,PEDDAPALLY,58835,58835,19,2021-02-02 15:00:00,2025-12-31 18:00:00,1752,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,RANGA REDDY,158622,158622,55,2021-02-02 15:00:00,2025-12-31 18:00:00,1750,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,SANGA REDDY,89162,89162,42,2021-02-02 15:00:00,2025-12-31 18:00:00,1752,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,SIDDIPET,149113,149113,35,2021-02-01 15:00:00,2025-12-31 18:00:00,1757,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,SIRCILLA,70733,70733,18,2021-02-02 15:00:00,2025-12-31 18:00:00,1726,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,SURYAPET,101471,101471,25,2021-01-01 03:00:00,2025-12-31 18:00:00,1812,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,VIKARABAD,86913,86913,30,2021-02-02 15:00:00,2025-12-31 18:00:00,1775,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,WANAPARTHY,44434,44434,16,2021-02-02 15:00:00,2025-12-31 18:00:00,1759,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,WARANGAL RURAL,89086,89086,21,2021-02-01 03:00:00,2025-12-31 18:00:00,1761,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,WARANGAL URBAN,54988,54988,17,2021-02-02 03:00:00,2025-12-31 18:00:00,1750,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,YADADRI,37154,37154,16,2023-03-20 17:55:00,2025-12-31 18:00:00,937,gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+Telangana,ADILABAD,9303,9303,9,2026-01-01 00:00:00,2026-11-27 00:00:00,329,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,BHADRADRI,29009,29009,26,2026-01-01 00:00:00,2026-11-27 00:00:00,331,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,BHUPALPALLY,16412,16412,16,2026-01-01 00:00:00,2026-11-27 00:00:00,330,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,HYDERABAD,46331,46331,40,2026-01-01 00:00:00,2026-11-27 12:00:00,331,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,JAGITYAL,13683,13683,14,2026-01-01 00:00:00,2026-11-27 00:00:00,330,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,JANGAON,12234,12234,11,2026-01-01 00:00:00,2026-11-27 12:00:00,329,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,JOGULAMBA(GADWAL),13204,13204,12,2026-01-01 00:00:00,2026-11-27 00:00:00,329,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,KAMAREDDY,31400,31400,28,2026-01-01 00:00:00,2026-11-27 00:00:00,330,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,KARIMNAGAR,7413,7413,7,2026-01-01 00:00:00,2026-11-27 00:00:00,329,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,KHAMMAM,22326,22326,21,2026-01-01 00:00:00,2026-11-27 00:00:00,331,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,KUMURAM BHEEM,8709,8709,8,2026-01-01 00:00:00,2026-11-27 00:00:00,329,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,MAHABUBABAD,29165,29165,24,2026-01-01 00:00:00,2026-11-27 00:00:00,329,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,MAHBUBNAGAR,20186,20186,18,2026-01-01 00:00:00,2026-11-27 18:00:00,331,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,MANCHERIAL,6942,6942,7,2026-01-01 00:00:00,2026-11-27 00:00:00,329,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,MEDAK,27964,27964,25,2026-01-01 00:00:00,2026-11-27 00:00:00,330,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,MEDCHAL,46568,46568,39,2026-01-01 00:00:00,2026-11-27 00:00:00,330,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,MULUGU,19696,19696,18,2026-01-01 00:00:00,2026-11-27 00:00:00,331,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,NAGARKURNOOL,23313,23313,24,2026-01-01 00:00:00,2026-11-27 12:00:00,329,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,NALGONDA,53590,53590,48,2026-01-01 00:00:00,2026-11-27 18:00:00,330,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,NARAYANPET,8457,8457,9,2026-01-01 00:00:00,2026-11-27 00:00:00,329,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,NIRMAL,22523,22523,19,2026-01-01 00:00:00,2026-11-27 00:00:00,329,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,NIZAMABAD,35221,35221,31,2026-01-01 00:00:00,2026-11-27 00:00:00,331,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,PEDDAPALLY,16402,16402,15,2026-01-01 00:00:00,2026-11-27 00:00:00,329,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,RANGA REDDY,59458,59458,46,2026-01-01 00:00:00,2026-11-27 18:00:00,331,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,SANGA REDDY,42966,42966,39,2026-01-01 00:00:00,2026-11-27 14:43:00,331,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,SIDDIPET,16571,16571,16,2026-01-01 00:00:00,2026-11-27 00:00:00,329,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,SIRCILLA,9638,9638,10,2026-01-01 00:00:00,2026-11-27 00:00:00,329,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,SURYAPET,19497,19497,17,2026-01-01 00:00:00,2026-11-27 00:00:00,330,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,VIKARABAD,25001,25001,25,2026-01-01 00:00:00,2026-11-27 00:00:00,329,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,WANAPARTHY,14227,14227,12,2026-01-01 00:00:00,2026-11-27 00:00:00,329,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,WARANGAL RURAL,13043,13043,12,2026-01-01 00:00:00,2026-11-27 00:00:00,329,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,WARANGAL URBAN,16397,16397,16,2026-01-01 00:00:00,2026-11-27 00:00:00,329,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+Telangana,YADADRI,18166,18166,16,2026-01-01 00:00:00,2026-11-27 00:00:00,330,gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv
+,,7266,7266,0,2007-01-01 00:00:00,2026-11-22 00:00:00,7266,open-meteo-17.40N78.46E505m.csv
+ANDAMAN & NICOBAR,NICOBAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDAMAN & NICOBAR,NORTH & MIDDLE ANDAMAN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDAMAN & NICOBAR,SOUTH ANDAMAN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,ANAKAPALLI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,ANANTAPURAMU,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,ANNAMAYYA DISTRICT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,BAPATLA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,CHITTOOR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,DR B R AMBEDKAR KONASEEMA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,EAST GODAVARI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,ELURU,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,GUNTUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,KAKINADA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,KRISHNA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,KURNOOL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,NANDYAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,NTR DISTRICT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,PALNADU,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,PARVATHIPURAM MANYAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,PRAKASAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,SPSR NELLORE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,SRI ALLURI SITHARAMARAJU DISTRICT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,SRI SATHYASAI DISTRICT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,SRIKAKULAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,TIRUPATI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,VISHAKHAPATNAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,VIZIANAGARAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,WEST GODAVARI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ANDHRA PRADESH,YSR DISTRICT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ARUNACHAL PRADESH,ANJAW,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ARUNACHAL PRADESH,CHANGLANG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ARUNACHAL PRADESH,DIBANG VALLEY,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ARUNACHAL PRADESH,EAST KAMENG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ARUNACHAL PRADESH,EAST SIANG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ARUNACHAL PRADESH,KURUNG KUMEY,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ARUNACHAL PRADESH,LOHIT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ARUNACHAL PRADESH,LOWER DIBANG VALLEY,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ARUNACHAL PRADESH,LOWER SUBANSIRI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ARUNACHAL PRADESH,PAPUM-PARE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ARUNACHAL PRADESH,TAWANG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ARUNACHAL PRADESH,TIRAP,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ARUNACHAL PRADESH,UPPER SIANG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ARUNACHAL PRADESH,UPPER SUBANSIRI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ARUNACHAL PRADESH,WEST KAMENG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ARUNACHAL PRADESH,WEST SIANG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,BAJALI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,BAKSA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,BARPETA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,BISWANATH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,BONGAIGAON,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,CACHAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,CHARAIDEO,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,CHIRANG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,DARRANG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,DHEMAJI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,DHUBRI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,DIBRUGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,GOALPARA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,GOLAGHAT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,HAILAKANDI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,HOJAI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,JORHAT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,KAMRUP METRO,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,KAMRUP RURAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,KARBI ANALOG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,KOKRAJHAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,LAKHIMPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,MAJULI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,MORIGAON,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,N.C HILLS,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,NAGAON,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,NALBARI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,SIBSAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,SONITPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,TAMULPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,TINSUKIA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,UDALGURI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ASSAM,WEST KARBI ANGLONG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,ARARIYA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,ARWAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,AURANGABAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,BANKA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,BEGUSARAI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,BHABUA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,BHAGALPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,BHOJPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,BUXAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,DRABHANGA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,GAYA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,GOPALGANJ,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,JAHANABAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,JAMUI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,KATIHAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,KHAGARIA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,KISHANGANJ,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,LAKHISARAI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,MADHEPURA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,MADUBANI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,MUNGER,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,MUZAFFARPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,NALANDA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,NAWADA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,PACHIM CHAMPARAN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,PATNA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,PURBA CHAMPARAN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,PURNIA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,ROHTAS,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,SAHARSA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,SAMASTIPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,SARAN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,SHEIKHPURA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,SHEOHAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,SITAMARHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,SIWAN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,SUPAUL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+BIHAR,VAISHALI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHANDIGARH,CHANDIGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,BALOD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,BALODA BAZAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,BALRAMPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,BASTAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,BEMETARA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,BIJAPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,BILASPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,DANTEWARA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,DHAMTARI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,DURG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,GARIABAND,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,JANJGIR_CHAMPA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,JASHPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,KABIRDHAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,KANKER,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,KHAIRAGARH-CHHUIKHADAN-GANDAI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,KONDAGAON,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,KORBA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,KOREA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,MAHASAMUND,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,MANENDRAGARH-CHIRMIRI-BHARATPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,MOHALA-MANPUR-CHOWKI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,MUNGELI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,NARAYANPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,RAIGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,RAIPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,RAJNANDGAON,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,SARANGARH-BILAIGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,SUKMA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,SURAJPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATISGARH,SURGUJA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+CHHATTISGARH,SAKTI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+DADRA & NAGAR HAVELI,DADAR & NAGAR HAVELI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+DAMAN & DIU,DAMAN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+DAMAN & DIU,DIU,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GOA,NORTH GOA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GOA,SOUTH GOA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,AHMADABAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,AMRELI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,ANAND,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,ARAVALLI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,BANASKANTHA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,BHARUCH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,BHAVNAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,BOTAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,CHHOTA UDEPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,DAHOD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,DANGS,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,DEVBHOOMI DWARKA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,GANDHINAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,GIR SOMNATH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,JAMNAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,JUNAGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,KACHCHH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,KHERA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,MAHESANA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,MAHISAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,MORBI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,NARMADA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,NAVSARI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,PANCHMAHAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,PATAN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,PORBANDAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,RAJKOT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,SABAR KANTHA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,SURAT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,SURENDRANAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,TAPI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,VADODARA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+GUJARAT,VALSAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,AMBALA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,BHIWANI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,CHARKHI DADRI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,FARIDABAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,FATEHABAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,GURGAON,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,HISAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,JHAJJAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,JIND,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,KAITHAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,KARNAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,KURUKSHETRA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,MAHENDRAGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,NUH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,PALWAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,PANCHKULA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,PANIPAT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,REWARI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,ROHTAK,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,SIRSA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,SONIPAT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HARYANA,YAMUNANAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HIMACHAL PRADESH,BILAASPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HIMACHAL PRADESH,CHAMBA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HIMACHAL PRADESH,HAMIRPURR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HIMACHAL PRADESH,KANGRA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HIMACHAL PRADESH,KINNAUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HIMACHAL PRADESH,KULLU,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HIMACHAL PRADESH,LAHUL&SPITI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HIMACHAL PRADESH,MANDI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HIMACHAL PRADESH,SHIMLA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HIMACHAL PRADESH,SIRMAUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HIMACHAL PRADESH,SOLAN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+HIMACHAL PRADESH,UNA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,ANANTNAG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,BADGAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,BANDIPORE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,BARAMULA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,DODA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,GANDERWAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,JAMMU,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,KATHUA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,KISTWAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,KULGAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,KUPWARA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,PULWAMA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,PUNCH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,RAJOURI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,RAMBAN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,RIASI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,SAMBA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,SHOPIAN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,SRINAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JAMMU AND KASHMIR,UDHAMPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,BOKARO,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,CHATRA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,DEOGHAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,DHANBAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,DUMKA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,EAST SINGHBHUM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,GARHWA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,GIRIDIH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,GODDA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,GUMLA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,HAZARIBAGH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,JAMTARA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,KHUNTI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,KODERMA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,LATEHAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,LOHARDAGA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,PAKUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,PALAMU,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,RAMGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,RANCHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,SAHEBGANJ,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,SARAIKELA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,SIMDEGA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+JHARKHAND,WEST SINGHBHUM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,BAGALKOT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,BANGALORE RURAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,BANGLORE URBAN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,BELGAUM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,BELLARY,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,BIDAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,BIJAAPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,CHAMARAJANAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,CHIKBALLAPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,CHIKMAGALUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,CHITRADURGA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,DAKSHIN KANNADA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,DAVANGERE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,DHARWAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,GADAG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,GULBARGA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,HASSAN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,HAVERI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,KODAGU,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,KOLAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,KOPPAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,MANDHYA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,MYSORE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,RAICHUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,RAMNAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,SHIMOGA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,TUMKUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,UDUPI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,UTTAR KANNADA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,VIJAYANAGARA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KARNATAKA,YADGIR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KERALA,ALAPPUZHA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KERALA,ERNAKULAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KERALA,IDUKKI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KERALA,KANNUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KERALA,KASARGOD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KERALA,KOLLAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KERALA,KOTTYAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KERALA,KOZIKOD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KERALA,MALAPPURAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KERALA,PALAKKAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KERALA,PATTANAMITTIA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KERALA,THIRUVANANTHPURAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KERALA,TRISHUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+KERALA,WAYANAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+LADAKH,KARGIL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+LADAKH,LEH AND LADAKH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+LAKSHADWEEP,LAKSHADWEEP,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,AGAR-MALWA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,ALIRAJPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,ANUPPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,ASHOKNAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,BALAGHAT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,BARWANI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,BETUL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,BHIND,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,BHOPAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,BURHANPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,CHHATARPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,CHHINDWARA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,DAMOH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,DATIA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,DEWAS,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,DHAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,DINDORI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,GUNA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,GWALIOR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,HARDA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,INDORE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,JABALPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,JHABUA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,KATNI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,KHANDWA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,KHARGONE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,MANDLA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,MANDSAUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,MORENA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,NARMADAPURAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,NARSHIMAPURA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,NIMACH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,NIWARI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,PANNA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,RAISEN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,RAJGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,RATLAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,REWA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,SAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,SATNA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,SEHORE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,SEONI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,SHAHDOL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,SHAJAPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,SHEOPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,SHIVPURI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,SIDHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,SINGRAULI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,TIKAMGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,UJJAIN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,UMARIA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MADHYA PRADESH,VIDESHA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,AHMADNAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,AKOLA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,AMARAVATI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,BHANDARA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,BID,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,BULDHANA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,CHANDRAPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,CHHATRAPATI SAMBHAJINAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,DHARASHIV,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,DHULE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,GADCHIROLI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,GONDIYA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,HINGOLI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,JALGAON,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,JALNA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,KOLHAPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,LATUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,MUMBAI CITY,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,NAGPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,NANDED,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,NANDURBAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,NASIK,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,PALGHAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,PARBHANI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,PUNE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,RAIGAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,RATNAGIRI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,SANGLI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,SATARA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,SINDHUDURG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,SOLAPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,SUBURBAN MUMBAI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,THANE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,WARDHA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,WASHIM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MAHARASHTRA,YAVATMAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MANIPUR,BISHNUPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MANIPUR,CHANDEL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MANIPUR,CHURACHANDPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MANIPUR,IMPHAL EAST,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MANIPUR,IMPHAL WEST,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MANIPUR,SENAPATI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MANIPUR,TAMENGLONG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MANIPUR,THOUBAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MANIPUR,UKHRUL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MEGHALAYA,EAST GARO HILLS,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MEGHALAYA,EAST JAINTIA HILLS,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MEGHALAYA,EAST KHASI HILLS,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MEGHALAYA,NORTH GARO HILLS,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MEGHALAYA,RI BHOI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MEGHALAYA,SOUTH GARO HILLS,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MEGHALAYA,SOUTH WEST GARO HILLS,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MEGHALAYA,SOUTH WEST KHASI HILLS,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MEGHALAYA,WEST GARO HILLS,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MEGHALAYA,WEST JAINTIA HILLS,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MEGHALAYA,WEST KHASI HILLS,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MIZORAM,AIZAWL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MIZORAM,CHAMPHAI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MIZORAM,KOLASIB,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MIZORAM,LAWNGTLAI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MIZORAM,LUNGLEI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MIZORAM,MAMIT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MIZORAM,SAIHA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+MIZORAM,SERCHHIP,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NAGALAND,DIMAPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NAGALAND,KIPHIRE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NAGALAND,KOHIMA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NAGALAND,LONGLENG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NAGALAND,MOKOKCHUNG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NAGALAND,MON,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NAGALAND,PEREN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NAGALAND,PHEK,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NAGALAND,TUENSANG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NAGALAND,WOKHA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NAGALAND,ZUNHEBOTO,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NCT of DELHI,CENTRAL DELHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NCT of DELHI,EAST DELHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NCT of DELHI,NEW DELHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NCT of DELHI,NORTH DELHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NCT of DELHI,NORTH EAST DELHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NCT of DELHI,NORTH WEST DELHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NCT of DELHI,SOUTH DELHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NCT of DELHI,SOUTH EAST DELHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NCT of DELHI,SOUTH WEST DELHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+NCT of DELHI,WEST DELHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,ANUGUL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,BALANGIR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,BALESHWAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,BARAGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,BAUDA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,BHADRAK,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,CUTTACK,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,DEOGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,DHENKANAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,GAJAPATHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,GANJAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,JAGATSINGHAPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,JAJAPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,JHARSUGUDA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,KALAHANDI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,KANDHAMAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,KENDRAPARHA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,KENDUJHAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,KHORDHA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,KORAPUT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,MALKANGIRI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,MAYURBHANJ,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,NABARANGAPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,NAYAGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,NUAPARHA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,PURI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,RAYAGARHA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,SAMBALPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,SUBARNAPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+ODISHA,SUNDARGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUDUCHERRY,KARAIKAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUDUCHERRY,MAHE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUDUCHERRY,PUDUCHERY,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUDUCHERRY,YANAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,AMRITSAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,BARNALA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,BATHINDA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,FARIDKOT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,FATEHGARH SAHIB,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,FAZILKA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,FIROZPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,GURDASPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,HOSHIARPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,JALANDHAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,KAPURTHALA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,LUDHIANA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,MANSA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,MOGA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,MUKTSAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,PATHANKOT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,PATIALA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,RUPNAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,SANGRUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,SAS NAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,SBS NAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+PUNJAB,TARN TARAN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,AJMER,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,ALWAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,BANSWARA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,BARAN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,BARMER,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,BHARATPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,BHILWARA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,BIKANER,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,BUNDI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,CHITTAURGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,CHURU,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,DAUSA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,DHOLPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,DUNGARPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,GANGANAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,HANUMANGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,JAIPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,JAISELMER,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,JALOR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,JHALAWAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,JHUNJHUNUN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,JODHPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,KARAULI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,KOTA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,NAGAUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,PALI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,PRATAAPGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,RAJSMAND,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,SIKAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,SIROHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,SWAIMADHOPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,TONK,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+RAJASTHAN,UDAIPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+SIKKIM,PAKYONG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+SIKKIM,SORENG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,ARIYALUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,CHENGALPATTU,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,CHENNAI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,COIMBATORE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,CUDDALORE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,DHARAMPURI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,DINDIGUL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,ERODE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,KALLAKURICHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,KANCHIPURAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,KANYAKUMARI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,KARUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,KRISHNAGIRI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,MADURAI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,NAGAPATTINAM,43,43,0,2026-08-22 00:00:00,2026-11-26 00:00:00,43,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,NAMAKKAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,NILGIRI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,PERAMBALUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,PUDUKKOTTAI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,RAMANATHAPURAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,RANIPET,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,SALEM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,SIVAGANGA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,TENI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,TENKASI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,THANJAVUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,THIRUVARUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,TIRUCHIRAPPALLI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,TIRUNELVELI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,TIRUPATTUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,TIRUPPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,TIRUVALLUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,TIRUVANNAMALAI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,TUTICORIN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,VELLORE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,VILLUPURAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMIL NADU,VIRUDHUNAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TAMILNADU,MAYILADUTHURAI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,ADILABAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,B. KOTHAGUDEM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,HANUMAKONDA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,HYDERABAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,J. BHUPALPALLY,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,JAGTIAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,JANGAON,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,JOGULAMBA GADWAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,KAMAREDDY,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,KARIMNAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,KHAMMAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,KUMARAM BHEEM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,M. MALKAJGIRI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,MAHABUBABAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,MAHABUBNAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,MANCHERIAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,MEDAK,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,MULUGU,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,NAGARKURNOOL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,NALGONDA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,NARAYANPET,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,NIRMAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,NIZAMABAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,PEDDAPALLE,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,RAJANNA SIRCILLA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,RANGAREDDY,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,SANGAREDDY,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,SIDDIPET,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,SURYAPET,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,VIKARABAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,WANAPARTHY,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,WARANGAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TELANGANA,Y. BHUVANAGIRI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TRIPURA,DHALAI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TRIPURA,GOMATI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TRIPURA,KHOWAI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TRIPURA,NORTH TRIPURA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TRIPURA,SIPAHIJALA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TRIPURA,SOUTH TRIPURA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TRIPURA,UNAKOTI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+TRIPURA,WEST TRIPURA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,AGRA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,ALIGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,AMBEDKARNAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,AMETHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,AMROHA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,AURAIYA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,AYODHYA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,AZAMGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,BADAUN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,BAGHPAT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,BAHRAICH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,BALARAMPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,BALLIA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,BANDA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,BARABANKI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,BAREILLY,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,BASTI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,BHADOHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,BIJNOR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,BULANDSAHAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,CHANDAULI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,CHITRAKOOT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,DEORIA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,ETAH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,ETAWAH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,FARRUKHABAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,FATEHPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,FIROZABAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,GAUTAMBUDHNAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,GAZIPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,GHAZIABAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,GONDA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,GORAKHPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,HAMIRPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,HAPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,HARDOI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,HATHRAS,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,JALAUN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,JAUNPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,JHANSI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,KANNAUJ,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,KANPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,KANPUR DEHAT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,KASGANJ,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,KAUSHAMBI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,KHERI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,KUSHINAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,LALITPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,LUCKNOW,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,MAHARAJGANJ,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,MAHOBA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,MAINPURI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,MATHURA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,MAU,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,MEERUT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,MIRZAPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,MORADABAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,MUZAFARNAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,PILHIBHIT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,PRATAPGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,PRAYAGRAJ,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,RAIBEARELI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,RAMPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,SAMBHAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,SANTKABIRNAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,SHAHJAHANPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,SHAMLI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,SHARANPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,SHRAWASTI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,SIDDHARTHNAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,SITAPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,SONBHADRA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,SULTANPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,UNNAO,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTAR PRADESH,VARANASI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTARAKHAND,ALMORA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTARAKHAND,BAGESHWAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTARAKHAND,CHAMOLI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTARAKHAND,CHAMPAWAT,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTARAKHAND,DEHRADUN,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTARAKHAND,HARIDWAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTARAKHAND,NANITAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTARAKHAND,PAURI GARHWAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTARAKHAND,PITHORAGARH,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTARAKHAND,RUDRAPRAYAG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTARAKHAND,TEHRI GARWAL,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTARAKHAND,UDHAM SINGH NAGAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+UTTARAKHAND,UTTARKASHI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,ALIPURDUAR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,BANKURA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,BIRBHUM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,DAKSHIN DINAJPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,DARJEELING,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,EASTMEDNIPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,HAORA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,HUGLI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,JALPAIGURI,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,JHARGRAM,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,KALIMPONG,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,KOLKATA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,MALDA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,MURSIDABAD,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,NADIA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,NORTH 24 PRAGANA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,PASHCHIM MEDINIPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,PURULIYA,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,SOUTH 24 PARGANAS,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+WEST BENGAL,UTTAR_DINAJPUR,99,99,0,2026-08-19 00:00:00,2026-11-26 00:00:00,99,rainfall_districtwise_daily_imd.csv
+Telangana,ADILABAD,7604,7604,2,2023-07-26 19:00:00,2025-12-20 15:00:00,677,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,BHADRADRI,2317,2317,2,2023-08-23 15:00:00,2025-12-16 20:00:00,277,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,BHUPALPALLY,7916,7916,2,2023-08-10 17:00:00,2025-12-31 12:00:00,663,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,JOGULAMBA(GADWAL),951,951,1,2023-09-18 18:15:00,2025-11-19 12:10:00,134,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,KAMAREDDY,3478,3478,1,2023-07-11 19:00:00,2025-12-14 21:00:00,552,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,KARIMNAGAR,3101,3101,1,2023-05-30 17:00:00,2025-12-02 03:00:00,478,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,KHAMMAM,4174,4174,4,2023-09-04 16:00:00,2025-12-31 22:00:00,409,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,KUMURAM BHEEM,5751,5751,3,2023-08-10 15:00:00,2025-12-17 13:00:00,626,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,MAHBUBNAGAR,1114,1114,1,2023-09-22 00:00:00,2025-11-04 07:00:00,169,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,MANCHERIAL,870,870,1,2023-08-21 10:00:00,2025-12-20 15:00:00,184,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,MEDAK,3914,3914,1,2023-07-04 08:00:00,2025-11-13 15:00:00,568,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,MULUGU,6784,6784,2,2023-05-30 06:00:00,2025-12-19 18:00:00,645,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,NAGARKURNOOL,1807,1807,3,2023-08-17 16:00:00,2025-12-17 01:00:00,270,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,NALGONDA,2741,2741,3,2023-09-30 17:00:00,2025-12-27 12:00:00,279,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,NARAYANPET,343,343,1,2023-09-25 16:00:00,2025-11-06 15:00:00,82,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,NIRMAL,6047,6047,3,2023-07-24 15:30:00,2025-12-22 20:00:00,492,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,PEDDAPALLY,3518,3518,1,2023-09-04 15:00:00,2025-12-31 10:00:00,528,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,RAJANNA SIRCILLA,7105,7105,2,2023-06-06 09:00:00,2025-12-18 08:00:00,677,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,SANGA REDDY,627,627,1,2023-10-25 15:00:00,2025-11-01 19:00:00,153,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,SIDDIPET,932,932,1,2023-11-07 11:00:00,2025-12-31 12:00:00,260,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,VIKARABAD,510,510,1,2024-05-06 16:00:00,2025-11-04 23:00:00,121,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,WANAPARTHY,619,619,1,2023-09-22 07:00:00,2025-12-14 19:00:00,148,rainfall_tel_hr_telangana_sw_ts_2021_2025.csv
+Telangana,ADILABAD,4195,4195,2,2026-01-14 06:00:00,2026-11-26 13:00:00,204,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,BHADRADRI,801,801,2,2026-02-10 16:00:00,2026-11-04 21:00:00,147,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,BHUPALPALLY,4680,4680,2,2026-01-01 13:00:00,2026-11-27 23:00:00,262,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,JOGULAMBA(GADWAL),127,127,1,2026-01-04 14:00:00,2026-11-19 14:00:00,50,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,KAMAREDDY,2245,2245,1,2026-01-14 15:00:00,2026-11-26 13:00:00,179,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,KARIMNAGAR,2200,2200,1,2026-01-14 04:00:00,2026-11-26 13:00:00,150,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,KHAMMAM,1917,1917,4,2026-01-01 06:00:00,2026-11-27 08:00:00,202,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,KUMURAM BHEEM,2428,2428,3,2026-01-14 07:00:00,2026-11-26 13:00:00,209,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,MAHBUBNAGAR,335,335,1,2026-04-25 20:00:00,2026-11-12 20:00:00,75,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,MANCHERIAL,303,303,1,2026-02-21 11:10:00,2026-10-29 10:00:00,76,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,MEDAK,2182,2182,1,2026-01-14 07:00:00,2026-11-26 21:00:00,183,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,MULUGU,3838,3838,2,2026-01-12 19:00:00,2026-11-26 13:00:00,180,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,NAGARKURNOOL,484,484,3,2026-02-09 12:00:00,2026-11-26 22:00:00,105,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,NALGONDA,372,372,3,2026-02-02 12:25:00,2026-11-27 23:00:00,101,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,NARAYANPET,175,175,1,2026-02-14 00:00:00,2026-11-27 18:00:00,58,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,NIRMAL,4611,4611,3,2026-01-04 16:00:00,2026-11-26 13:00:00,207,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,PEDDAPALLY,2182,2182,1,2026-01-12 07:20:00,2026-11-26 13:00:00,170,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,RAJANNA SIRCILLA,3101,3101,2,2026-01-02 08:00:00,2026-11-26 14:00:00,201,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,SANGA REDDY,304,304,1,2026-02-11 07:00:00,2026-11-27 01:00:00,70,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,SIDDIPET,705,705,1,2026-01-01 17:00:00,2026-11-26 13:00:00,184,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,VIKARABAD,132,132,1,2026-01-09 16:00:00,2026-09-24 05:00:00,47,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,WANAPARTHY,113,113,1,2026-02-23 12:50:00,2026-09-24 06:00:00,42,rainfall_tel_hr_telangana_sw_ts_2026_2030.csv
+Telangana,Adilabad,13158,13158,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Bhadradri Kothagudem,16813,16813,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Hanumakonda,10234,10234,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Hyderabad,11696,11696,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Jagtial,14380,14380,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Jangaon,8772,8772,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Jayashankar,8041,8041,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Jogulamba Gadwal,8772,8772,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Kamareddy,17304,17304,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Karimnagar,11696,11696,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Khammam,15351,15351,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Kumuram Bheem,10965,10965,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Mahabubabad,12918,12918,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Mahabubnagar,12307,12307,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Mancherial,13158,13158,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Medak,15351,15351,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Medchal-Malkajgiri,10965,10965,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Mulugu,6579,6579,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Nagarkurnool,14620,14620,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Nalgonda,23272,23272,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Narayanpet,9263,9263,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Nirmal,13889,13889,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Nizamabad,23643,23643,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Peddapalli,10234,10234,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Rajanna Sircilla,9503,9503,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Rangareddy,19737,19737,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Sangareddy,20348,20348,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Siddipet,18766,18766,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Suryapet,16813,16813,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Vikarabad,14500,14500,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Wanaparthy,10234,10234,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Warangal,9503,9503,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv
+Telangana,Yadadri Bhuvanagiri,12427,12427,0,2023-02-01 00:00:00,2025-01-31 00:00:00,731,Telangana_combined_weather_data.csv

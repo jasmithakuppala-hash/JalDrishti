@@ -1,0 +1,104 @@
+{
+  "project": "JalDrishti",
+  "phase": "Phase 4E Architecture Freeze",
+  "date_frozen": "2026-11-28",
+  "status": "Production Frozen & Awaiting Phase 5/6 Sign-off",
+  "models": {
+    "production_forecasting_engine": {
+      "model_id": "JALDRISHTI-PROD-PERSISTENCE-V1",
+      "model_family": "Statistical Baseline / Zero-Order Hold with Conformal Uncertainty",
+      "approved_horizons": [
+        "telemetry_6",
+        "telemetry_24",
+        "telemetry_168",
+        "telemetry_360",
+        "telemetry_720",
+        "telemetry_1440",
+        "telemetry_2160",
+        "manual_1"
+      ],
+      "formulation": "y_hat(t+h) = y(t), where t <= origin - delay_hours",
+      "operational_latency": {
+        "telemetry_hours": 6,
+        "manual_hours": 168
+      },
+      "intended_use": [
+        "Municipal water resource planning and baseline groundwater monitoring",
+        "Station-specific persistence benchmarks with rigorous conformal interval bounds",
+        "Screened monitoring stations across the 97 verified GHMC network locations"
+      ],
+      "prohibited_applications": [
+        "Individual borewell failure predictions",
+        "Spatial interpolation rasters published as true water level surfaces without physical vertical datum leveling",
+        "Automated ward-level disaster declarations without multi-source field verification",
+        "Extrapolation beyond monitored casing points in unmonitored fracture zones"
+      ],
+      "performance_summary": {
+        "telemetry_6h": {"mae_m": 0.2529, "pct_within_1m": 95.31, "coverage_90_pct": 88.82, "full_width_90_m": 0.7600},
+        "telemetry_24h": {"mae_m": 0.2921, "pct_within_1m": 94.33, "coverage_90_pct": 89.30, "full_width_90_m": 0.9984},
+        "telemetry_7d": {"mae_m": 0.7020, "pct_within_1m": 86.75, "coverage_90_pct": 91.09, "full_width_90_m": 3.2244},
+        "telemetry_15d": {"mae_m": 1.1971, "pct_within_1m": 67.97, "coverage_90_pct": 91.27, "full_width_90_m": 5.1800},
+        "telemetry_30d": {"mae_m": 1.9056, "pct_within_1m": 49.30, "coverage_90_pct": 92.93, "full_width_90_m": 9.7800},
+        "telemetry_60d": {"mae_m": 2.8476, "pct_within_1m": 32.55, "coverage_90_pct": 93.44, "full_width_90_m": 15.9726},
+        "telemetry_90d": {"mae_m": 3.6831, "pct_within_1m": 37.26, "coverage_90_pct": 92.99, "full_width_90_m": 20.5158},
+        "manual_1m": {"mae_m": 4.2140, "pct_within_1m": 32.38, "coverage_90_pct": 83.81, "full_width_90_m": 10.9100}
+      },
+      "advantages": [
+        "Mathematically dominates all ML challengers on held-station spatial transfer",
+        "Zero parameter estimation variance; immune to distribution shift explosions",
+        "Inherently datum-consistent because predictions remain at the sensor's own baseline",
+        "Near-perfect empirical coverage for 90% conformal intervals (88.8% to 93.4%)"
+      ],
+      "limitations": [
+        "Assumes stationarity; zero skill at detecting the timing or slope of dynamic drawdown transitions",
+        "Prediction intervals widen with lead time (up to 20.5m at 90 days)",
+        "Cannot incorporate forecasted monsoon rainfall or pumping demand surges"
+      ]
+    },
+    "experimental_challenger_engine": {
+      "model_id": "JALDRISHTI-EXP-CATBOOST-DELTA-V1",
+      "model_family": "Gradient Boosted Decision Trees on Differenced Targets (Delta)",
+      "status": "EXPERIMENTAL_RESEARCH_ONLY (Not Approved for Automated Production Alerting)",
+      "formulation": "y_hat(t+h) = y(t) + delta_hat(t+h), where delta = y(t+h) - y(t)",
+      "features_used": [
+        "sin_month", "cos_month", "target_sin_month", "target_cos_month",
+        "dry_season", "target_dry_season", "monsoon_sw", "target_monsoon_sw",
+        "delta_prior", "slope_prior", "delta_mean3", "rel_mean_history",
+        "age_days", "prior_days", "lat", "lon"
+      ],
+      "evaluation_findings": {
+        "manual_1m_temporal": {
+          "mae_m": 3.6891,
+          "persistence_mae_m": 4.2140,
+          "improvement_pct": 12.46,
+          "level_r2": 0.7290,
+          "delta_r2": -0.0228,
+          "balanced_accuracy_pct": 32.95,
+          "drawdown_recall_pct": 0.0,
+          "disqualification_reason": "Zero recall on falling water levels (0/13 falling events detected). High overall accuracy was purely an artifact of class imbalance (83.8% rising post-monsoon data)."
+        },
+        "telemetry_24h_temporal": {
+          "mae_m": 0.3271,
+          "persistence_mae_m": 0.2921,
+          "improvement_pct": -12.00,
+          "balanced_accuracy_pct": 45.24,
+          "drawdown_recall_pct": 0.96,
+          "disqualification_reason": "Worse MAE than persistence; missed 99% of falling water events."
+        },
+        "telemetry_90d_temporal": {
+          "mae_m": 4.1293,
+          "persistence_mae_m": 3.6831,
+          "improvement_pct": -12.12,
+          "balanced_accuracy_pct": 47.31,
+          "drawdown_recall_pct": 48.60,
+          "disqualification_reason": "Worse MAE than persistence; false rising alert rate of 45.3%."
+        },
+        "spatial_transfer": {
+          "error_inflation": "Degrades by -11% to -34% relative to persistence across held-out stations.",
+          "undercoverage": "90% conformal intervals achieve only 52% to 76% empirical coverage on held-out stations."
+        }
+      },
+      "advisory_readiness_verdict": "REJECTED FOR PRODUCTION ADVISORY. Retained strictly in models/phase4d/ for offline research and post-hoc seasonal drawdown analysis."
+    }
+  }
+}

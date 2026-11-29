@@ -1,0 +1,30 @@
+field,network,role,unit,spatial_support,definition
+station_key,both,join_only,identifier,well,Source-network station/district/coordinate key. Use only for grouping.
+forecast_origin,both,join_only,source-clock timestamp,well,Scheduled first day of month or nominal six-hour timestamp.
+horizon,both,task_selector,calendar months or hours,well,Select a single lead before fitting or evaluation.
+target_observed_at,both,target_metadata,source-clock timestamp,well,Actual date/time of the future measurement. Exclude from X.
+target_value,both,target,manual mbgl or telemetry signed m,well,Observed future value. Sign/reference of telemetry unconfirmed.
+month_sin,both,origin_known,dimensionless,calendar,sine of 2π × (origin month − 1) / 12.
+hour_sin,telemetry,origin_known,dimensionless,calendar,sine of 2π × source-clock origin hour / 24.
+month_cos,both,origin_known,dimensionless,calendar,cosine of 2π × (origin month − 1) / 12.
+hour_cos,telemetry,origin_known,dimensionless,calendar,cosine of 2π × source-clock origin hour / 24.
+southwest_monsoon,both,origin_known,boolean,calendar,"Origin is in June–September, a calendar-season proxy. Actual onset varies."
+gw_lag1,both,conditional_history,manual mbgl or telemetry signed m,well,Observed level exactly 1 prior calendar month(s) or six-hour slot(s). Missing slots remain null.
+gw_lag2,both,conditional_history,manual mbgl or telemetry signed m,well,Observed level exactly 2 prior calendar month(s) or six-hour slot(s). Missing slots remain null.
+gw_lag3,both,conditional_history,manual mbgl or telemetry signed m,well,Observed level exactly 3 prior calendar month(s) or six-hour slot(s). Missing slots remain null.
+gw_mean3,both,conditional_history,manual mbgl or telemetry signed m,well,Arithmetic mean of all three exact prior slots. All required.
+gw_change2,both,conditional_history,manual mbgl or telemetry signed m,well,"Lag 1 minus lag 3, spanning two nominal slots."
+gw_trend_per_slot,both,conditional_history,m per month or m per 6 h,well,Endpoint change divided by two nominal slots. Requires both endpoints.
+point_rain_7d_mm,both,conditional_history,mm,Hyderabad export point (shared city covariate),Sum of 7 consecutive daily rain values through origin date minus 2 days.
+point_rain_30d_mm,both,conditional_history,mm,Hyderabad export point (shared city covariate),Sum of 30 consecutive daily rain values through origin date minus 2 days.
+point_tmin_7d_c,both,conditional_history,°C,Hyderabad export point (shared city covariate),Mean of seven consecutive daily tmin values through origin date minus 2 days.
+point_tmax_7d_c,both,conditional_history,°C,Hyderabad export point (shared city covariate),Mean of seven consecutive daily tmax values through origin date minus 2 days.
+mandal_rain_7d_mm,manual,conditional_history,mm,prior well's reported district and mandal,Sum of 7 consecutive daily rain values through origin date minus 2 days.
+mandal_rain_30d_mm,manual,conditional_history,mm,prior well's reported district and mandal,Sum of 30 consecutive daily rain values through origin date minus 2 days.
+mandal_tmin_7d_c,manual,conditional_history,°C,prior well's reported district and mandal,Mean of seven consecutive daily tmin values through origin date minus 2 days.
+mandal_tmax_7d_c,manual,conditional_history,°C,prior well's reported district and mandal,Mean of seven consecutive daily tmax values through origin date minus 2 days.
+point_rain_api7_mm,both,conditional_history,mm,Hyderabad export point,"Seven-day antecedent precipitation index, weights 1, 0.85, …, 0.85⁶ from newest to oldest, ending D−2."
+point_et0_7d_mm,both,conditional_history,mm,Hyderabad export point,Sum of seven consecutive daily FAO reference ET0 values ending D−2.
+prior_well_aquifer,manual,conditional_history,source category,well,Same well's recorded aquifer class from the prior calendar month. No map-based imputation.
+gw_lag1_observed_at,both,lineage_only,source-clock timestamp,well,"Observed timestamp supporting the first lag, if present."
+weather_window_end,both,lineage_only,calendar date,well,Requested end date of complete daily windows. This is not a publication timestamp.

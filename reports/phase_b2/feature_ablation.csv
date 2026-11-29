@@ -1,0 +1,7 @@
+feature_set,features_count,val_accuracy,val_balanced_accuracy,val_macro_f1
+full_suite_b2,55,67.17,64.76,62.26
+minus_multiscale_momentum,44,66.45,63.81,61.32
+minus_volatility_regimes,50,66.97,64.24,61.94
+minus_weather_climate,38,67.48,65.24,62.67
+minus_calendar_seasonality,44,66.31,64.28,61.6
+minus_station_normalized,50,66.77,64.11,61.66

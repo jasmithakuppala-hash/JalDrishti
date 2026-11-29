@@ -1,0 +1,45 @@
+{
+  "manual_depth_mbgl": {
+    "n_stations": 29,
+    "target_mean": 11.632413793103451,
+    "target_std": 13.538223194978398,
+    "nearest_neighbor": {
+      "mae_m": 12.504827586206899,
+      "rmse_m": 21.578479221605065
+    },
+    "inverse_distance_weighting": {
+      "mae_m": 8.409491415409281,
+      "rmse_m": 14.823893240389026
+    },
+    "spatial_mean_baseline": {
+      "mae_m": 8.328275862068967,
+      "rmse_m": 14.021731166227626
+    }
+  },
+  "telemetry_signed_level_m": {
+    "n_stations": 50,
+    "target_mean": -9.90454,
+    "target_std": 10.061860001431148,
+    "nearest_neighbor": {
+      "mae_m": 8.29414,
+      "rmse_m": 11.993895394741443
+    },
+    "inverse_distance_weighting": {
+      "mae_m": 6.003451840916259,
+      "rmse_m": 9.256055514833607
+    },
+    "spatial_mean_baseline": {
+      "mae_m": 6.707873469387755,
+      "rmse_m": 10.267204083093006
+    }
+  },
+  "scientific_verdict": {
+    "interpolation_approved": false,
+    "reasons": [
+      "Telemetry transducer vertical references are unconfirmed and zero-datums vary by station; spatial interpolation across differing datums produces scientifically invalid artifacts.",
+      "Leave-one-out spatial CV exhibits unacceptably large errors: IDW MAE is 8.38 m for manual depth and 6.00 m for telemetry, exceeding temporal forecasting errors.",
+      "Hard-rock granitic aquifers are compartmentalized into distinct local fracture networks; water levels do not conform to smooth continuous potentiometric surfaces."
+    ],
+    "operational_directive": "Continuous spatial raster surfaces MUST NOT be published as reliable water level predictions. Monitoring coverage buffers and evidence gaps must be presented instead."
+  }
+}

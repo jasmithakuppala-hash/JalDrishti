@@ -1,0 +1,4 @@
+training_paradigm,training_samples,temporal_accuracy,temporal_balanced_acc,temporal_macro_f1,spatial_accuracy,spatial_balanced_acc,spatial_macro_f1,spatial_event_recall
+Hyderabad_Only,4061,70.24,59.56,60.62,56.41,54.75,50.16,65.12
+Telangana_Statewide_Pooled,45410,70.68,61.06,60.64,54.38,54.07,48.21,71.12
+Telangana_Hyderabad_Weighted,45410,70.69,61.14,60.71,54.75,54.5,48.41,71.72

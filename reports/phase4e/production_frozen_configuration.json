@@ -1,0 +1,73 @@
+{
+  "project": "JalDrishti",
+  "version": "1.0.0-frozen-phase4e",
+  "approved_date": "2026-11-28",
+  "architecture": "Single-Engine Production Baseline (Statistical Persistence) with Dual-Track Measurement Separation",
+  "active_horizons": {
+    "telemetry": [6, 24, 168, 360, 720, 1440, 2160],
+    "manual": [1]
+  },
+  "approved_models": {
+    "telemetry_6": {"method": "persistence", "unit": "hours", "status": "APPROVED_PRODUCTION"},
+    "telemetry_24": {"method": "persistence", "unit": "hours", "status": "APPROVED_PRODUCTION"},
+    "telemetry_168": {"method": "persistence", "unit": "hours", "status": "APPROVED_PRODUCTION"},
+    "telemetry_360": {"method": "persistence", "unit": "hours", "status": "APPROVED_PRODUCTION"},
+    "telemetry_720": {"method": "persistence", "unit": "hours", "status": "APPROVED_PRODUCTION"},
+    "telemetry_1440": {"method": "persistence", "unit": "hours", "status": "APPROVED_PRODUCTION"},
+    "telemetry_2160": {"method": "persistence", "unit": "hours", "status": "APPROVED_PRODUCTION"},
+    "manual_1": {"method": "persistence", "unit": "months", "status": "APPROVED_PRODUCTION"}
+  },
+  "operational_delays_hours": {
+    "telemetry": 6,
+    "manual": 168
+  },
+  "measurement_reference_separation": {
+    "telemetry": {
+      "measurement_type": "signed_telemetry_sensor_level",
+      "datum_status": "unresolved_vertical_casing_reference",
+      "warning": "Values reflect transducer depth below casing top. True MSL elevation or depth below ground level is unresolved without differential GPS / total station survey."
+    },
+    "manual": {
+      "measurement_type": "depth_mbgl",
+      "datum_status": "depth_below_ground_level",
+      "warning": "Values reflect tape measurement below ground level. Direct numerical addition with signed telemetry is strictly invalid."
+    }
+  },
+  "reliability_and_safety_flags": [
+    "stale_observation",
+    "insufficient_validation_sample",
+    "uncalibrated_sensor_datum",
+    "wide_prediction_interval",
+    "interval_exceeds_user_tolerance",
+    "telemetry_data_gap",
+    "geographical_extrapolation_unsupported",
+    "monitored_station_only",
+    "no_individual_borewell_failure_claim"
+  ],
+  "api_output_schema": {
+    "station_key": "string (unique hash)",
+    "station_id": "string",
+    "name": "string (location label)",
+    "network": "enum ['manual', 'telemetry']",
+    "latitude": "float",
+    "longitude": "float",
+    "station_role": "enum ['development', 'spatial_validation', 'spatial_test']",
+    "origin": "ISO 8601 string",
+    "target_date": "ISO 8601 string",
+    "lead": "int",
+    "horizon_unit": "enum ['hours', 'months']",
+    "predicted_value": "float",
+    "intervals": {
+      "0.8": "[float, float]",
+      "0.9": "[float, float]"
+    },
+    "model": "string ('persistence')",
+    "version": "string",
+    "unit": "string ('m')",
+    "reference": "string",
+    "disclaimer": "string",
+    "age_days": "float",
+    "availability_delay_hours": "int",
+    "flags": "list[string]"
+  }
+}

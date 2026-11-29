@@ -1,0 +1,13 @@
+{
+  "total_wards": 145,
+  "wards_with_telemetry": 48,
+  "wards_with_manual": 24,
+  "wards_with_both": 19,
+  "wards_with_telemetry_only": 29,
+  "wards_with_manual_only": 5,
+  "wards_unmonitored": 92,
+  "critical_blindspots_gt_3km": 2,
+  "peripheral_gaps_1_5_to_3km": 47,
+  "monitored_within_1_5km": 96,
+  "urban_rain_gauges_inside_ghmc": 0
+}

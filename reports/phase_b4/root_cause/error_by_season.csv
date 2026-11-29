@@ -1,0 +1,5 @@
+season,n,acc_soft,acc_hard,event_recall,mae_ml,mae_pers,pct_events
+Dry Summer (Mar-May),16105,66.72,59.56,87.99,0.3325,0.3297,40.16
+Monsoon (Jun-Sep),24112,68.14,63.09,87.48,0.3224,0.3396,44.36
+Post-Monsoon (Oct-Nov),10476,73.0,66.82,87.84,0.3237,0.3371,36.43
+Winter (Dec-Feb),11422,69.2,63.69,84.14,0.2504,0.2571,38.32

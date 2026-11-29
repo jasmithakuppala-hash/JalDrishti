@@ -1,0 +1,9 @@
+horizon,approved_numerical_engine,selected_direction_classifier,selected_event_classifier,feature_count,training_sample_count,training_station_count,model_artifact_path
+6h,Persistence,HistGradientBoostingClassifier / B5_Hierarchical_Tuned_Hard,B5_Dedicated_Event_Detector,81,45410,606,models/phase_b5/event_detector_6h.joblib; models/phase4/approved.json
+24h,Persistence,HistGradientBoostingClassifier / B5_Hierarchical_Tuned_Hard,B5_Dedicated_Event_Detector,81,45410,606,models/phase_b5/event_detector_24h.joblib; models/phase4/approved.json
+7d,Persistence,HistGradientBoostingClassifier / XGBClassifier,B5_Dedicated_Event_Detector,81,45410,606,models/phase_b5/event_detector_7d.joblib; models/phase4/approved.json
+15d,Persistence,B5_Hydrological_MoE / B5_Hierarchical_Tuned_Hard,B5_Dedicated_Event_Detector,81,45410,606,models/phase_b5/event_detector_15d.joblib; models/phase4/approved.json
+30d,Persistence,XGBClassifier / B5_Joint_MultiTask,B5_Dedicated_Event_Detector,81,45410,606,models/phase_b5/event_detector_30d.joblib; models/phase4/approved.json
+60d,Persistence,B5_Hierarchical_Tuned_Soft,B5_Dedicated_Event_Detector,81,45410,606,models/phase_b5/event_detector_60d.joblib; models/phase4/approved.json
+90d,Persistence,B5_Hierarchical_Tuned_Soft / B5_Hierarchical_Tuned_Hard,B5_Dedicated_Event_Detector,81,45410,606,models/phase_b5/event_detector_90d.joblib; models/phase4/approved.json
+1m,Persistence,CatBoostClassifier / B5_Hierarchical_Tuned_Soft,B5_Dedicated_Event_Detector,81,177698,1615,models/phase_b5/event_detector_1m.joblib; models/phase4/approved.json

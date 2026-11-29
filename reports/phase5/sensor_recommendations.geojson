@@ -1,0 +1,334 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "total_recommendations": 15,
+    "telemetry_piezometers_recommended": 6,
+    "manual_calibration_wells_recommended": 5,
+    "urban_rain_gauges_recommended": 4,
+    "disclaimer": "Distinguishes candidate monitoring areas from field-verified installation sites."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2975,
+          17.4908
+        ]
+      },
+      "properties": {
+        "recommendation_id": "REC-TEL-01",
+        "sensor_type": "telemetry_groundwater_piezometer",
+        "priority": "HIGH_SPATIAL_GAP",
+        "ward_id": "relation/7867251",
+        "ward_name": "Ward 111 Bharati Nagar",
+        "latitude": 17.4908,
+        "longitude": 78.2975,
+        "distance_to_nearest_existing_km": 4.24,
+        "rationale": "Ward centroid is 4.24 km from nearest telemetry sensor. Closes critical spatial observation blindspot in municipal monitoring network.",
+        "verification_status": "candidate_monitoring_area (requires field utility, access and siting survey)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.3238,
+          17.4417
+        ]
+      },
+      "properties": {
+        "recommendation_id": "REC-TEL-02",
+        "sensor_type": "telemetry_groundwater_piezometer",
+        "priority": "HIGH_SPATIAL_GAP",
+        "ward_id": "relation/7848824",
+        "ward_name": "Ward 105 Gachibowli",
+        "latitude": 17.4417,
+        "longitude": 78.3238,
+        "distance_to_nearest_existing_km": 3.94,
+        "rationale": "Ward centroid is 3.94 km from nearest telemetry sensor. Closes critical spatial observation blindspot in municipal monitoring network.",
+        "verification_status": "candidate_monitoring_area (requires field utility, access and siting survey)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4271,
+          17.54
+        ]
+      },
+      "properties": {
+        "recommendation_id": "REC-TEL-03",
+        "sensor_type": "telemetry_groundwater_piezometer",
+        "priority": "HIGH_SPATIAL_GAP",
+        "ward_id": "relation/7852868",
+        "ward_name": "Ward 129 Suraram",
+        "latitude": 17.54,
+        "longitude": 78.4271,
+        "distance_to_nearest_existing_km": 3.67,
+        "rationale": "Ward centroid is 3.67 km from nearest telemetry sensor. Closes critical spatial observation blindspot in municipal monitoring network.",
+        "verification_status": "candidate_monitoring_area (requires field utility, access and siting survey)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4597,
+          17.3555
+        ]
+      },
+      "properties": {
+        "recommendation_id": "REC-TEL-04",
+        "sensor_type": "telemetry_groundwater_piezometer",
+        "priority": "HIGH_SPATIAL_GAP",
+        "ward_id": "relation/7856367",
+        "ward_name": "Ward 53 Doodh Bowli",
+        "latitude": 17.3555,
+        "longitude": 78.4597,
+        "distance_to_nearest_existing_km": 3.15,
+        "rationale": "Ward centroid is 3.15 km from nearest telemetry sensor. Closes critical spatial observation blindspot in municipal monitoring network.",
+        "verification_status": "candidate_monitoring_area (requires field utility, access and siting survey)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.413,
+          17.5269
+        ]
+      },
+      "properties": {
+        "recommendation_id": "REC-TEL-05",
+        "sensor_type": "telemetry_groundwater_piezometer",
+        "priority": "HIGH_SPATIAL_GAP",
+        "ward_id": "relation/7852869",
+        "ward_name": "Ward 125 Gajularamaram",
+        "latitude": 17.5269,
+        "longitude": 78.413,
+        "distance_to_nearest_existing_km": 3.02,
+        "rationale": "Ward centroid is 3.02 km from nearest telemetry sensor. Closes critical spatial observation blindspot in municipal monitoring network.",
+        "verification_status": "candidate_monitoring_area (requires field utility, access and siting survey)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4494,
+          17.3495
+        ]
+      },
+      "properties": {
+        "recommendation_id": "REC-TEL-06",
+        "sensor_type": "telemetry_groundwater_piezometer",
+        "priority": "HIGH_SPATIAL_GAP",
+        "ward_id": "relation/7856366",
+        "ward_name": "Ward 55 Ramnaspura",
+        "latitude": 17.3495,
+        "longitude": 78.4494,
+        "distance_to_nearest_existing_km": 3.02,
+        "rationale": "Ward centroid is 3.02 km from nearest telemetry sensor. Closes critical spatial observation blindspot in municipal monitoring network.",
+        "verification_status": "candidate_monitoring_area (requires field utility, access and siting survey)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4048,
+          17.3306
+        ]
+      },
+      "properties": {
+        "recommendation_id": "REC-MAN-CAL-01",
+        "sensor_type": "manual_calibration_sounder",
+        "priority": "HIGH_DATUM_CALIBRATION",
+        "ward_id": "relation/7848844",
+        "ward_name": "Ward 60 Rajendra Nagar",
+        "latitude": 17.3306,
+        "longitude": 78.4048,
+        "distance_to_nearest_existing_km": 4.69,
+        "rationale": "Ward has 2 active telemetry sensor(s) with unconfirmed vertical datum, but zero co-located manual tape sounding wells. Manual calibration well enables physical datum verification.",
+        "verification_status": "candidate_monitoring_area (requires co-location or proximity agreement with existing sensor)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4108,
+          17.4264
+        ]
+      },
+      "properties": {
+        "recommendation_id": "REC-MAN-CAL-02",
+        "sensor_type": "manual_calibration_sounder",
+        "priority": "HIGH_DATUM_CALIBRATION",
+        "ward_id": "relation/7848859",
+        "ward_name": "Ward 95 Jubilee Hills",
+        "latitude": 17.4264,
+        "longitude": 78.4108,
+        "distance_to_nearest_existing_km": 2.48,
+        "rationale": "Ward has 1 active telemetry sensor(s) with unconfirmed vertical datum, but zero co-located manual tape sounding wells. Manual calibration well enables physical datum verification.",
+        "verification_status": "candidate_monitoring_area (requires co-location or proximity agreement with existing sensor)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5135,
+          17.5238
+        ]
+      },
+      "properties": {
+        "recommendation_id": "REC-MAN-CAL-03",
+        "sensor_type": "manual_calibration_sounder",
+        "priority": "HIGH_DATUM_CALIBRATION",
+        "ward_id": "relation/7849439",
+        "ward_name": "Ward 133 Macha Bolarum",
+        "latitude": 17.5238,
+        "longitude": 78.5135,
+        "distance_to_nearest_existing_km": 2.95,
+        "rationale": "Ward has 2 active telemetry sensor(s) with unconfirmed vertical datum, but zero co-located manual tape sounding wells. Manual calibration well enables physical datum verification.",
+        "verification_status": "candidate_monitoring_area (requires co-location or proximity agreement with existing sensor)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5605,
+          17.4948
+        ]
+      },
+      "properties": {
+        "recommendation_id": "REC-MAN-CAL-04",
+        "sensor_type": "manual_calibration_sounder",
+        "priority": "HIGH_DATUM_CALIBRATION",
+        "ward_id": "relation/7849497",
+        "ward_name": "Ward 1 Kapra",
+        "latitude": 17.4948,
+        "longitude": 78.5605,
+        "distance_to_nearest_existing_km": 1.68,
+        "rationale": "Ward has 1 active telemetry sensor(s) with unconfirmed vertical datum, but zero co-located manual tape sounding wells. Manual calibration well enables physical datum verification.",
+        "verification_status": "candidate_monitoring_area (requires co-location or proximity agreement with existing sensor)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5586,
+          17.4127
+        ]
+      },
+      "properties": {
+        "recommendation_id": "REC-MAN-CAL-05",
+        "sensor_type": "manual_calibration_sounder",
+        "priority": "HIGH_DATUM_CALIBRATION",
+        "ward_id": "relation/7850095",
+        "ward_name": "Ward 7 Chilka Nagar",
+        "latitude": 17.4127,
+        "longitude": 78.5586,
+        "distance_to_nearest_existing_km": 1.43,
+        "rationale": "Ward has 1 active telemetry sensor(s) with unconfirmed vertical datum, but zero co-located manual tape sounding wells. Manual calibration well enables physical datum verification.",
+        "verification_status": "candidate_monitoring_area (requires co-location or proximity agreement with existing sensor)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.475,
+          17.412
+        ]
+      },
+      "properties": {
+        "recommendation_id": "REC-RAIN-AWS-01",
+        "sensor_type": "urban_automated_rain_gauge",
+        "priority": "CRITICAL_METEOROLOGICAL_VOID",
+        "zone_focus": "Central Zone Core",
+        "latitude": 17.412,
+        "longitude": 78.475,
+        "rationale": "Zero state hourly precipitation gauges exist inside 2018 GHMC municipal footprint. Essential for capturing micro-convective storm precipitation driving urban recharge in Khairatabad/Nampally urban heat & runoff core.",
+        "verification_status": "candidate_monitoring_area (requires meteorological clearing and tamper-proof mounting site)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.49,
+          17.485
+        ]
+      },
+      "properties": {
+        "recommendation_id": "REC-RAIN-AWS-02",
+        "sensor_type": "urban_automated_rain_gauge",
+        "priority": "CRITICAL_METEOROLOGICAL_VOID",
+        "zone_focus": "North Zone Core",
+        "latitude": 17.485,
+        "longitude": 78.49,
+        "rationale": "Zero state hourly precipitation gauges exist inside 2018 GHMC municipal footprint. Essential for capturing micro-convective storm precipitation driving urban recharge in Quthbullapur/Secunderabad catchment zone.",
+        "verification_status": "candidate_monitoring_area (requires meteorological clearing and tamper-proof mounting site)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.55,
+          17.375
+        ]
+      },
+      "properties": {
+        "recommendation_id": "REC-RAIN-AWS-03",
+        "sensor_type": "urban_automated_rain_gauge",
+        "priority": "CRITICAL_METEOROLOGICAL_VOID",
+        "zone_focus": "East Zone Core",
+        "latitude": 17.375,
+        "longitude": 78.55,
+        "rationale": "Zero state hourly precipitation gauges exist inside 2018 GHMC municipal footprint. Essential for capturing micro-convective storm precipitation driving urban recharge in LB Nagar/Musi river transition corridor.",
+        "verification_status": "candidate_monitoring_area (requires meteorological clearing and tamper-proof mounting site)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.36,
+          17.435
+        ]
+      },
+      "properties": {
+        "recommendation_id": "REC-RAIN-AWS-04",
+        "sensor_type": "urban_automated_rain_gauge",
+        "priority": "CRITICAL_METEOROLOGICAL_VOID",
+        "zone_focus": "West Zone Core",
+        "latitude": 17.435,
+        "longitude": 78.36,
+        "rationale": "Zero state hourly precipitation gauges exist inside 2018 GHMC municipal footprint. Essential for capturing micro-convective storm precipitation driving urban recharge in Serilingampally IT/urban expansion belt.",
+        "verification_status": "candidate_monitoring_area (requires meteorological clearing and tamper-proof mounting site)"
+      }
+    }
+  ]
+}

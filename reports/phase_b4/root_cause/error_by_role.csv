@@ -1,0 +1,3 @@
+role,n,acc_soft,acc_hard,event_recall,mae_ml,mae_pers,pct_events,mean_std5
+development,58630,69.4,63.47,86.53,0.2806,0.2921,40.12,0.1939
+spatial_test,3485,58.45,53.6,94.17,0.8406,0.8158,52.65,0.6501

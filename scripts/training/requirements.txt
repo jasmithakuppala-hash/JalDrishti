@@ -1,0 +1,10 @@
+scikit-learn==1.7.2
+joblib==1.5.2
+duckdb==2.0.1
+pandas==2.3.3
+numpy==2.3.5
+pyarrow==21.0.0
+matplotlib==3.10.6
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10

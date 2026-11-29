@@ -1,0 +1,26 @@
+{
+  "6": {
+    "algo": "HistGradientBoostingClassifier",
+    "learning_rate": 0.05336078763651482,
+    "max_depth": 7,
+    "n_estimators": 50
+  },
+  "24": {
+    "algo": "LGBMClassifier",
+    "learning_rate": 0.0857318700900095,
+    "max_depth": 6,
+    "n_estimators": 75
+  },
+  "168": {
+    "algo": "LGBMClassifier",
+    "learning_rate": 0.0334642863949445,
+    "max_depth": 7,
+    "n_estimators": 75
+  },
+  "720": {
+    "algo": "HistGradientBoostingClassifier",
+    "learning_rate": 0.07406263114512672,
+    "max_depth": 5,
+    "n_estimators": 100
+  }
+}

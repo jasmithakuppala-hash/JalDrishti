@@ -1,0 +1,4 @@
+,Pred_Decreasing,Pred_Stable,Pred_Increasing
+Actual_Decreasing,20,10,30
+Actual_Stable,2,0,19
+Actual_Increasing,0,1,19

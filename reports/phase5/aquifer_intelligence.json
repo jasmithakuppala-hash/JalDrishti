@@ -1,0 +1,72 @@
+{
+  "source_reports": [
+    {
+      "title": "Groundwater Resource Assessment and Management Plan for Hyderabad District",
+      "publisher": "Central Ground Water Board (CGWB) & SGWD Telangana",
+      "date": "June 2022",
+      "citation": "17001330861309419758file.pdf#page=48",
+      "key_findings": {
+        "primary_lithology": "Archaean Pink and Grey Granites and Gneisses (Peninsular Gneissic Complex)",
+        "weathered_zone_thickness_m": "5 to 25 m depth below ground level",
+        "fractured_aquifer_depth_m": "Extends up to 200 m depth with sheet jointing and sub-vertical fractures",
+        "transmissivity_m2_per_day": "0.48 to 202 m\u00b2/day",
+        "urban_recharge_dynamics": "Significant proportion of recharge originates from pipeline transmission losses and sewer exfiltration/storm runoff rather than pristine meteoric precipitation.",
+        "2020_assessment_stage": "97% stage of groundwater extraction; 8 of 16 mandals overexploited (Asifnagar, Bahadurpura, Bandlaguda, Charminar, Khairatabad, Musheerabad, Saidabad, Nampally)."
+      }
+    },
+    {
+      "title": "Aquifer Management Plan of Medchal\u2013Malkajgiri District",
+      "publisher": "CGWB",
+      "date": "March 2022",
+      "citation": "1700134996769730988file.pdf#page=44",
+      "key_findings": {
+        "primary_lithology": "Granites and Granodiorites",
+        "weathered_zone_thickness_m": "15 to 30 m",
+        "fracture_depths_m": "11 to 196 m",
+        "transmissivity_m2_per_day": "0.09 to 93 m\u00b2/day",
+        "critical_mandals": [
+          "Bachpalle",
+          "Balanagar",
+          "Kukatpally",
+          "Quthbullapur"
+        ]
+      }
+    },
+    {
+      "title": "National Aquifer Mapping and Management Plan (NAQUIM) of Rangareddy District",
+      "publisher": "CGWB",
+      "date": "March 2022",
+      "citation": "rangareddy_naquim_final.pdf#page=34",
+      "key_findings": {
+        "primary_lithology": "Granites with Deccan Trap Basalts capping western ridges",
+        "deep_fractures_m": "25 to 199 m",
+        "2020_assessment_status": "Serilingampally mandal reached 101% development (Overexploited category)."
+      }
+    },
+    {
+      "title": "NAQUIM 2.0 Detailed Hydrogeological Investigation",
+      "publisher": "CGWB",
+      "date": "2025",
+      "citation": "1772444931125638582file.pdf#page=15",
+      "key_findings": {
+        "primary_lithology": "Granites and Gneisses (Peninsular Gneissic Complex)",
+        "study_area": "750 km\u00b2 in peri-urban mandals",
+        "weathered_thickness": "67% of area exhibits 10\u201320 m weathered mantle",
+        "deeper_well_yield_lps": "<1 to 6 L/s"
+      }
+    }
+  ],
+  "hydrogeological_recharge_guidelines": [
+    {
+      "technique": "Rooftop Rainwater Harvesting (RRWH) with Injection Shafts",
+      "suitability": "High in built-up granitic urban areas where surface paving impedes natural infiltration.",
+      "design_constraint": "Requires de-silting chambers and dual filter media (sand/gravel) to prevent fracture clogging by urban street sediments."
+    },
+    {
+      "technique": "Urban Tank & Cascade Lake Restoration",
+      "suitability": "Musi basin traditional tank network (Mir Alam Tank, Hussain Sagar, Durgam Cheruvu catchments).",
+      "design_constraint": "Must separate sewage inflows from storm runoff to protect unconfined weathered aquifers from heavy metal and nitrate contamination."
+    }
+  ],
+  "scientific_disclaimer": "Aquifer parameters represent regional assessment ranges documented by CGWB. Station-specific transmissivity or storage coefficients must not be fabricated without pumping test records."
+}

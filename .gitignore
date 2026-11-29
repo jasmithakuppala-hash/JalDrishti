@@ -1,0 +1,51 @@
+# Environments & Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Byte-compiled / optimized / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+catboost_info/
+
+# Local Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+FRONTEND/**/.env.local
+FRONTEND/**/.env.*.local
+
+# Node / Frontend Build Outputs
+node_modules/
+FRONTEND/**/node_modules/
+FRONTEND/**/dist/
+.vite/
+
+# Runtime Temporary Files & Caches
+.runtime/
+reports/codex_evaluation_*/
+*.log
+
+# Local SQLite & Temporary Databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Backups & Temp files
+backups/
+*.bak
+*.backup
+*.tmp
+*.temp
+
+# Large Raw Datasets (>50MB / >100MB GitHub limit)
+# Note: Full pre-cleaned and panel datasets reside in data/phase2/ (all <35MB and fully committed).
+# Official download links and setup instructions for raw dumps are documented in README.md.
+gwl_tel_6_hourly_telangana_gw_ts_2021_2025.csv
+gwl_tel_6_hourly_telangana_gw_ts_2026_2030.csv

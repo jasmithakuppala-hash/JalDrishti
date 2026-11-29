@@ -1,0 +1,9 @@
+check_category,description,status,evidence
+Chronological Splits,Training outcomes do not exceed fold validation cutoffs (label availability embargo),PASS,Audited 426 model fits across manual & telemetry. Max available train target < fold start across all fits.
+Geographical Splits,Spatial validation and test stations are held out completely from training pools,PASS,Roles strictly mutually exclusive. Train roles in fit audit: {'development'}. Zero spatial test stations in training.
+Target Alignment,Target timestamps strictly equal origin + horizon duration without time drift,PASS,"Verified exact timestamp arithmetic: target = origin + DateOffset(months=lead) for manual, Timedelta(hours=lead) for telemetry."
+Feature & Target Leakage,Weather and autoregressive windows strictly precede issuance origin time,PASS,"Weather features enforce 2-day historical lag (weather_end = origin - 2d). Sensor history enforces reporting delay (6h telemetry, 168h manual)."
+Data Duplication,Clean station series contain no duplicate observation timestamps per station,PASS,"DuckDB preprocessing deduplication and Phase 2 step review enforce unique (station_key, observed_at)."
+Preprocessing Isolation,SimpleImputer and StandardScaler fit strictly on training fold past,PASS,"Pipeline in train.py wraps SimpleImputer and StandardScaler inside estimator, fit exclusively on training data."
+Evaluation Sample Parity,Competing ML models and persistence baseline evaluated on identical observation subsets,PASS,"Scoring inner-joins predictions on valid (pred, last) pairs, guaranteeing identical N and stations across comparisons."
+Metric Consistency,Reported metrics match recomputed metrics from raw prediction tensors,PASS,Audited 22 reported metric rows in Phase 4 final_metrics.csv. Recomputed MAE and RMSE match within 1e-6.
